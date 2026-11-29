@@ -1,2 +1,3 @@
 # QuantLens
 A high-performance C++20 &amp; Qt6 desktop platform for bi-temporal quantitative research, deterministic backtesting, and on-chain fund-flow analytics.
+QuantLens is a local-first quantitative research and blockchain analytics desktop platform built with modern C++20 and Qt6. Powered by a decoupled, headless C++20 core (libquantlens_core), it combines bi-temporal time alignment (preventing look-ahead bias), O(1) incremental factor computation, deterministic event-driven backtesting, and Ethereum on-chain transaction graph tracing—designed to evolve seamlessly from an interactive research terminal into a reproducible scientific benchmark via Python bindings.
