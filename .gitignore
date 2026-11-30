@@ -1,0 +1,10 @@
+/build/
+/out/
+/.vs/
+/.venv/
+/CMakeUserPresets.json
+*.user
+__pycache__/
+*.py[cod]
+/data/raw/
+/data/benchmarks/
