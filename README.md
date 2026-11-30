@@ -103,3 +103,5 @@ python scripts/verify_v05.py
 1. `main` 分支受保护，始终保持可一键编译运行，仅通过 Pull Request 合入。
 2. 个人工作分支命名：`lead/w1-core`、`collab/w1-oop`、`ai/w1-data`。
 3. 重要版本节点打 Tag 留档：`v0.5-release`（12.09 冻结）、`v1.0-final`（12.28 冻结）。
+A high-performance C++20 &amp; Qt6 desktop platform for bi-temporal quantitative research, deterministic backtesting, and on-chain fund-flow analytics.
+QuantLens is a local-first quantitative research and blockchain analytics desktop platform built with modern C++20 and Qt6. Powered by a decoupled, headless C++20 core (libquantlens_core), it combines bi-temporal time alignment (preventing look-ahead bias), O(1) incremental factor computation, deterministic event-driven backtesting, and Ethereum on-chain transaction graph tracing—designed to evolve seamlessly from an interactive research terminal into a reproducible scientific benchmark via Python bindings.
