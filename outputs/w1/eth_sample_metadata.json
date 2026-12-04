@@ -8,164 +8,164 @@
   "audit": {
     "checks": [
       {
-        "block_hash": "0x8e945085a8ea83c5ea68b039f94c5bb318aa040fdd9e1e2469a7a957141b7527",
-        "block_num": 26512640,
+        "block_hash": "0x1a2e7c37db43661f6076c04d3f062a2be31bc5d017075369861b10b7a7d7796e",
+        "block_num": 23900908,
         "index": 0,
         "status": "PASS",
-        "tx_hash": "0x64d7ffff13151bfe2ece269cad27e9f9659725a763482897071d2230216b8bfd",
-        "value_wei": "63303711110532284416"
+        "tx_hash": "0x1a42ae84641cbd4136211cb41a5239e202901c5bd78b991935aa9d65fe42f7a5",
+        "value_wei": "11241760000000000000"
       },
       {
-        "block_hash": "0x6a187adf7021fed49512b6a4d68caa2331be79ee322d5311bbfe5ee6932f5fdf",
-        "block_num": 26512757,
-        "index": 263,
+        "block_hash": "0xde99ec81199b7f8a01faab5ac7b0e9bd2b13a80e5794bba40286eb233ad9bd2c",
+        "block_num": 23901412,
+        "index": 252,
         "status": "PASS",
-        "tx_hash": "0xd198426146ff5cecd48a8f304e198cc851e1de5f2e611d755e06a2e0e3506691",
-        "value_wei": "23000000000000000000"
+        "tx_hash": "0x12666beb3b635e27a7511930ebccb36d0d44f5c5da1a93a9761c9e7ffb14b939",
+        "value_wei": "13080000000000000000"
       },
       {
-        "block_hash": "0xcce53f57ae02b188f49a1f075fa62443fafaf935d053bcf0f6c9fe353fd272dc",
-        "block_num": 26512876,
-        "index": 526,
+        "block_hash": "0x48d4a9ac7bcdba29e0397d055803290faaeef74e51101ded095df7a2f9844a89",
+        "block_num": 24114778,
+        "index": 505,
         "status": "PASS",
-        "tx_hash": "0xe55b6ce9729be9a8a105b652ef7075ac08449039483ab4d4c9154bb38ac49307",
-        "value_wei": "36032554852996570000"
+        "tx_hash": "0x747025c86b6bf741c6c77bb20c6f477796cf2461f816c8d74ad56baa0beb4fd3",
+        "value_wei": "63999876723248856464"
       },
       {
-        "block_hash": "0x4e0de7a84bf799326bd82177665cc204d2f9829fe57aa02646f2a011b7d72180",
-        "block_num": 26513114,
-        "index": 789,
+        "block_hash": "0xf00a2ba7a18aab7365f5185a042cfbfed5a264f0e4b992906b46a5bee5715e97",
+        "block_num": 24115096,
+        "index": 757,
         "status": "PASS",
-        "tx_hash": "0x81539f120e64690fb51452255a327e7074b853bd5f88b361a4ccda9c8e6a693c",
-        "value_wei": "44247897297470406640"
+        "tx_hash": "0x5b1ccae46fd91b451fe1e82ccec10613c50772a68e5b0d1964a8dc7731491326",
+        "value_wei": "30000000000000000000"
       },
       {
-        "block_hash": "0xcaf2d50377601b7821206d9aadb23f95815202333d7979f17fb44dd08fc90b64",
-        "block_num": 26513365,
-        "index": 1052,
+        "block_hash": "0xb36860d6ee4cfc78a59cb35d20393b4e046d3365a5ef4edf606a2eb1aaa37559",
+        "block_num": 24337085,
+        "index": 1010,
         "status": "PASS",
-        "tx_hash": "0x5b9896aa2ac09d58320318a98d6281149a50258bd0a84b3e911f3466a8efb186",
-        "value_wei": "13005079360000000000"
+        "tx_hash": "0x3507dae4b34b56637f2c3adface90e5441397e15a092ab75e4da2560bab37a9c",
+        "value_wei": "14999764477575336834"
       },
       {
-        "block_hash": "0xc13c56295f01efb019957412992645e16168cf07a42a778bbc5cb745f501d741",
-        "block_num": 26513562,
-        "index": 1315,
+        "block_hash": "0x31c6d6a568fb3ce81284dc7a0d42ed485f1bd4dfd63461847418c1ba93c8487c",
+        "block_num": 24551774,
+        "index": 1262,
         "status": "PASS",
-        "tx_hash": "0x0777723a80e5a3dbb2215dcd5dcc6b381281a77539145e41e9de441b0cfc252d",
-        "value_wei": "18323731056870000000"
+        "tx_hash": "0xe6d76fd9ad830284a56dacec1d31aa5fe51e97894353a404da725d061df25cbd",
+        "value_wei": "16243134461081966592"
       },
       {
-        "block_hash": "0x85a0d8a7c13ac4d6d3089ec3752669e781d019bb7a396fdaad0e6583cfa89a20",
-        "block_num": 26513762,
-        "index": 1578,
+        "block_hash": "0x3b518dd597c63fd4d15858d4188cc668922574d8d7c5d3810d34620cbd3eba78",
+        "block_num": 24552090,
+        "index": 1515,
         "status": "PASS",
-        "tx_hash": "0xac9b2717c01907ff0aafcb47b10aa34e29a8e8dab7cc5ceb03ec4e7c687f6896",
-        "value_wei": "471852850000000000000"
+        "tx_hash": "0xb4c40c13cc8628b341b24cf7abfecee218ac217d465182ea28dba851a21b758a",
+        "value_wei": "82240111720000073916"
       },
       {
-        "block_hash": "0x56be5dcf9d6a5bc9bd1b223008df76f43414bcc88468c69308eeb4512f17d505",
-        "block_num": 26513992,
-        "index": 1841,
+        "block_hash": "0x9e6be73908f35663c888c6d95ef5c35cd4c4de42d30378a8fba9ef9cb06eb38b",
+        "block_num": 24759842,
+        "index": 1768,
         "status": "PASS",
-        "tx_hash": "0x2a8abeb3fe9dba40342a1e1fea956bcea0a393557f5552650e0ec8895afbe73f",
-        "value_wei": "10820000000000000000"
+        "tx_hash": "0xed220e7d389b7f75db456612cabc5772d43352b81846d9404a22005593a323bb",
+        "value_wei": "27740000000000000000"
       },
       {
-        "block_hash": "0x9f47a818bc5b8c306c9edd8323ceec5b1cf0d862962ed1ef49cb478283db14d9",
-        "block_num": 26514328,
-        "index": 2104,
+        "block_hash": "0x5a48723067da50826f19109193bdc69dca47825ea2ccfa673c137b3d3819e380",
+        "block_num": 24982074,
+        "index": 2020,
         "status": "PASS",
-        "tx_hash": "0x6c91d64b5a3a6e80a878679556158699c797d49c3c480abdfd8eb871fbe3d451",
-        "value_wei": "181807760100000000000"
+        "tx_hash": "0xad5040ece34967929d5811a64b999035cc7a13f5098835e9f60600ce94a47975",
+        "value_wei": "160000000000000000000"
       },
       {
-        "block_hash": "0x502d313f4ad7b95ff65d54e20bd6dd5e637b058fcde0c6bd5b1ba08e5e6ba06c",
-        "block_num": 26514560,
-        "index": 2367,
+        "block_hash": "0x5653cde38a908fcfd85ede5655cc41f259338c23241df9204384799bc2537c52",
+        "block_num": 24982414,
+        "index": 2273,
         "status": "PASS",
-        "tx_hash": "0x3432a2ebd9be95bf557e702200715d2bccc412256073fdbc1bd921508344cd91",
-        "value_wei": "52827592055166812160"
-      },
-      {
-        "block_hash": "0x9627ac142d2471ad59f48b73c58549b44cab2d303f897f10ea6f514c6849eaaf",
-        "block_num": 26514803,
-        "index": 2631,
-        "status": "PASS",
-        "tx_hash": "0xd0453cf0713b80bf4c6574a15eee3636841243e610f87c4ab1e095003dd41a69",
-        "value_wei": "10394900000000000000"
-      },
-      {
-        "block_hash": "0x89f9a87e554d3c63b22161c6a281cb865409559722b9e05155df9633f9f725e8",
-        "block_num": 26515091,
-        "index": 2894,
-        "status": "PASS",
-        "tx_hash": "0x020848bc834dd7f8aa84be7343ee5da77562878d00eb414c9d76b38a70215e13",
-        "value_wei": "13111524131920305700"
-      },
-      {
-        "block_hash": "0xd6592f9f0f6fa5d853f90203dc4e0bf96beb1ae232513130d5e035a6974e6c18",
-        "block_num": 26515321,
-        "index": 3157,
-        "status": "PASS",
-        "tx_hash": "0x3b6689f57bfa99af155fd6ae903af97ba3dd26e881310ee3e7186379f2701935",
-        "value_wei": "15091209756900000000"
-      },
-      {
-        "block_hash": "0x278b511f491b2c32380ee14dd38ceb627c3bea18d5a9dc66aab4567b92eae23d",
-        "block_num": 26515656,
-        "index": 3420,
-        "status": "PASS",
-        "tx_hash": "0xe93b0117e2186bdf9acdf003c614db93d357e566430f51daf3d129e76cdcd3fc",
+        "tx_hash": "0xc45a65b1f02edb530f43618ad492de395e38da788b814c4f389cf0ca9d28f46e",
         "value_wei": "10000000000000000000"
       },
       {
-        "block_hash": "0xcf6fc015ca590bf24875d2cb8661944391ce0448106688f24738acd4f1e51ecf",
-        "block_num": 26515892,
-        "index": 3683,
+        "block_hash": "0x93a1250b3c90a2800c1982c6320851bab81a214de73759b2ebeb548f0324111a",
+        "block_num": 25197325,
+        "index": 2525,
         "status": "PASS",
-        "tx_hash": "0x211e67110fb728876f0053132dd49cba70270cd996e677f36d13e16835a52913",
-        "value_wei": "90224204547290152960"
+        "tx_hash": "0x8e373a8f5c259881f2a65f6faa13836b5fdc0076661c6b7b253a6a80886d20f5",
+        "value_wei": "10291523393358489959"
       },
       {
-        "block_hash": "0xa1ec659e51f7efaba8cf8bead2ccb3184ecf3b267db8877bc359d4ed5903e2d7",
-        "block_num": 26516109,
-        "index": 3946,
+        "block_hash": "0xe65b073463d8e635c4b7a652a728039e4211a34a1193a22c0bdebcdf66f12bec",
+        "block_num": 25197644,
+        "index": 2778,
         "status": "PASS",
-        "tx_hash": "0xf5372481b2f3f6c1c32ccd5339f34707c5fa73e1c3b713dfdaaf65aacebc3cea",
-        "value_wei": "16661747920000000000"
+        "tx_hash": "0x9a324633867c16dca6f69de8c922ba629da452a2617a5a88247e24777ca468f0",
+        "value_wei": "523000000000000000000"
       },
       {
-        "block_hash": "0x34dc1c415db1cd0673037f847f243d7f782b02723a06f6e4907c19785d699c12",
-        "block_num": 26516337,
-        "index": 4209,
+        "block_hash": "0x424a09cf0c0b605d50add4df53ed331a75e84edda80319377e82212e912ce16c",
+        "block_num": 25419967,
+        "index": 3030,
         "status": "PASS",
-        "tx_hash": "0x7cffc17182ad9b15b448370bdb44e9a189f633e0b57d7b4b006e6a8f7fb7d99f",
-        "value_wei": "50000013834380615000"
+        "tx_hash": "0x64c9cc84d7bf41ec870c58c778effacdb17b94b75d4559249b32b509a92e353e",
+        "value_wei": "37341915310000000000"
       },
       {
-        "block_hash": "0x34b19de65e7c69d10bdf89da0a9493a71344f8c9c1121241364e87ad9a5aacc6",
-        "block_num": 26516637,
-        "index": 4472,
+        "block_hash": "0xb5ced4a49c19426c1df4245a2f380f6a0b9077816b6c0f9078dfd1b2a754cec0",
+        "block_num": 25634853,
+        "index": 3283,
         "status": "PASS",
-        "tx_hash": "0x987d4e4e80bc5871ca2c2ec9094a6af8b6b29410de9ecd7dabfa0dd51c7a3b36",
-        "value_wei": "34466445580000000000"
+        "tx_hash": "0x4c713a009020d4138bf89a1dea59301b4160c720cf81b9faadabf7fced27a4bf",
+        "value_wei": "21000000000000000000"
       },
       {
-        "block_hash": "0x5f5b6c948a1ffc0a25b69c08d9253d90a1b600d7092d93372fb668c3751a6a27",
-        "block_num": 26516895,
-        "index": 4735,
+        "block_hash": "0x96435c40dca2b589d4e848452c0b0212d4dc7aa98d7b8ece42cd149c34e25639",
+        "block_num": 25635158,
+        "index": 3536,
         "status": "PASS",
-        "tx_hash": "0xed37cba4724e37f078a53877555a39742c3a18d148c781bdb144e521f87ba83a",
-        "value_wei": "11214085034547867148"
+        "tx_hash": "0xe5338534c5a99b95a8e125bdb1916695d7340e74fba6c187e7149496cfa30f58",
+        "value_wei": "100000000000000000000"
       },
       {
-        "block_hash": "0x359111f4503a3f9f5cb93202bc8304cf7dab190a7475d72f6e56ffe16f6a08b2",
-        "block_num": 26517181,
-        "index": 4999,
+        "block_hash": "0x77d3c784491ea8eb5a801c07bc38debc67be52d1748853c5520c175f1c0e79ca",
+        "block_num": 25857483,
+        "index": 3788,
         "status": "PASS",
-        "tx_hash": "0x1239d096c3b840718e9c09841a84b10415f3782f93809c18f4b12b9d10e40bd0",
-        "value_wei": "15208736810000000000"
+        "tx_hash": "0xcd183b50cc5b2b396c13b9e42dedb82192e1f79faf13301f9b78fb4f894685b2",
+        "value_wei": "122973645687500000000"
+      },
+      {
+        "block_hash": "0x5d0e51c6b06c83598033e4d5d6f0c54421a7c46e0e51295b89287f05b3cbdff3",
+        "block_num": 26079461,
+        "index": 4041,
+        "status": "PASS",
+        "tx_hash": "0x9e6b32a08d50749558c3b50f6736bcba2e39e5cf4c0131db7c5c8cc2fe3acb19",
+        "value_wei": "13511121088663360790"
+      },
+      {
+        "block_hash": "0xee61c9f7afbb9ac5753509578dec6e3d867401048cb554c4d8d6b7acc1808e71",
+        "block_num": 26079771,
+        "index": 4293,
+        "status": "PASS",
+        "tx_hash": "0x91caf2e0eed981a2ba1845865e42048d19863fdd1d92e2203133988894f79f26",
+        "value_wei": "49999923852480504000"
+      },
+      {
+        "block_hash": "0x0f352a6dca516056e27e266bc8a03a3dbda7c63bc4f1a48ca90e9455d4958d37",
+        "block_num": 26294946,
+        "index": 4546,
+        "status": "PASS",
+        "tx_hash": "0xff6acbbbbd4f336dd87332d0601f35122b38371cdebff716cd9f3a6cd811a246",
+        "value_wei": "28719400000000000000"
+      },
+      {
+        "block_hash": "0x33daaf2de70523ca8943bbc0656a6781ff5022d7095673705336ab53236a5292",
+        "block_num": 26295257,
+        "index": 4799,
+        "status": "PASS",
+        "tx_hash": "0xcd757a8366a4281cbfdc4ce90baf6113a34e593ea1729b439997806361581432",
+        "value_wei": "63000000000000000000"
       }
     ],
     "mode": "same_provider",
@@ -174,40 +174,363 @@
     "status": "PASS"
   },
   "availability_mode": "simulated",
-  "candidate_count": 5035,
+  "candidate_count": 4961,
   "chain_id": 1,
   "confirmation_delay_ms": 12000,
-  "csv_sha256": "f9de047b975003c24f9afd3bd88fb62aa59ed995d3e82ca005e35a76ccdf5299",
+  "csv_sha256": "998d7758389fc7872cb05b031891cd05da16f03aaa99d4750518931b3606ef18",
   "dataset_version": "w1-v1.0.0",
-  "exported_rows": 5000,
-  "failed_transactions_excluded": 12,
-  "first_t_event_ms": 1795855835000,
+  "exported_rows": 4800,
+  "failed_transactions_excluded": 55,
+  "first_t_event_ms": 1764378095000,
   "historical_availability_verified": false,
+  "label_counts": {
+    "binance_hot": 381,
+    "bitfinex_hot": 27,
+    "bybit_hot": 7,
+    "coinbase_hot": 226,
+    "kraken_hot": 117,
+    "unknown": 4042
+  },
   "labels": {
-    "config_sha256": "6857d627b25fc0894e78a21a1eb1f653172a12ba785322b248dc8b5c87d86862",
-    "coverage": 0.0,
+    "config_sha256": "6895c33bc10e7d0ddc723592058e545fd0220d2ae483b9fa5eb438e8c27ed78b",
+    "coverage": 0.15791666666666668,
     "historical_availability_verified": false,
-    "known_rows": 0,
+    "known_rows": 758,
     "schema_version": "1.0",
-    "unknown_rows": 5000,
+    "unknown_rows": 4042,
     "usage": "descriptive only; never supplied to historical strategy"
   },
-  "last_t_event_ms": 1795910387000,
+  "last_t_event_ms": 1793239031000,
   "min_value_eth": "10.0",
   "min_value_wei": "10000000000000000000",
   "primary_provider": "https://ethereum-rpc.publicnode.com",
   "provider_failures": {
     "https://eth.llamarpc.com": "HTTP 525 from https://eth.llamarpc.com"
   },
-  "sample_type": "recent_qualified_transactions",
-  "scan_first_block": 26512623,
-  "scan_last_block": 26517182,
-  "scanned_blocks": 4560,
+  "sample_type": "stratified_temporal",
+  "scan_first_block": 23900901,
+  "scan_last_block": 26295259,
+  "scanned_blocks": 6740,
   "schema_version": "1.0",
   "snapshot": {
-    "bytes": 286799,
-    "path": "data/raw/eth/snapshot.json",
-    "sha256": "9083e84003d97f83748fbe1ef1350ad5d47c184ff7a94038c034ac1aa5cc5e4c"
+    "bytes": 442463,
+    "path": "data/raw/eth/stratified_snapshot.json",
+    "sha256": "8a8cd41cf47683cbdfb383a33e777bc4a8bedacc133e996f573fd5ac2771a702"
   },
-  "successful_qualified_count": 5023
+  "span_days": 334.0386111111111,
+  "successful_qualified_count": 4906,
+  "window_count": 12,
+  "windows": [
+    {
+      "anchor_before": {
+        "hash": "0x5bd5d5f456e0b34cfaf38cc23fd09828a8b8610c6bbd4f9ee4009f655f5e02e3",
+        "number": 23900900,
+        "timestamp": 1764377999
+      },
+      "candidate_count": 431,
+      "end_ms": 1766966400000,
+      "failed_transactions_excluded": 0,
+      "first_block": 23900901,
+      "known_rows": 40,
+      "label_counts": {
+        "binance_hot": 25,
+        "bitfinex_hot": 1,
+        "coinbase_hot": 8,
+        "kraken_hot": 6,
+        "unknown": 360
+      },
+      "label_coverage": 0.1,
+      "scan_first_block": 23900901,
+      "scan_last_block": 23901620,
+      "scanned_blocks": 720,
+      "selected_rows": 400,
+      "start_ms": 1764377999999,
+      "successful_qualified_count": 431
+    },
+    {
+      "anchor_before": {
+        "hash": "0xb202e309bd179b963b9b47262dbe9f522dd2d0d356e5df07545df9c842c814dc",
+        "number": 24114577,
+        "timestamp": 1766966399
+      },
+      "candidate_count": 456,
+      "end_ms": 1769644800000,
+      "failed_transactions_excluded": 45,
+      "first_block": 24114578,
+      "known_rows": 81,
+      "label_counts": {
+        "binance_hot": 51,
+        "bitfinex_hot": 2,
+        "coinbase_hot": 12,
+        "kraken_hot": 16,
+        "unknown": 319
+      },
+      "label_coverage": 0.2025,
+      "scan_first_block": 24114578,
+      "scan_last_block": 24115137,
+      "scanned_blocks": 560,
+      "selected_rows": 400,
+      "start_ms": 1766966400000,
+      "successful_qualified_count": 411
+    },
+    {
+      "anchor_before": {
+        "hash": "0x6bbaccea808c9d32123b5f0b8b44dd26fed923db52fb7ab9bafc43beb8254cfa",
+        "number": 24336785,
+        "timestamp": 1769644799
+      },
+      "candidate_count": 418,
+      "end_ms": 1772236800000,
+      "failed_transactions_excluded": 0,
+      "first_block": 24336786,
+      "known_rows": 76,
+      "label_counts": {
+        "binance_hot": 36,
+        "bitfinex_hot": 2,
+        "coinbase_hot": 30,
+        "kraken_hot": 8,
+        "unknown": 324
+      },
+      "label_coverage": 0.19,
+      "scan_first_block": 24336786,
+      "scan_last_block": 24337285,
+      "scanned_blocks": 500,
+      "selected_rows": 400,
+      "start_ms": 1769644800000,
+      "successful_qualified_count": 418
+    },
+    {
+      "anchor_before": {
+        "hash": "0x260ac8228ad432eefb92713f5145049b5d50591ec36816bb8b82f9f34f9dac7d",
+        "number": 24551711,
+        "timestamp": 1772236799
+      },
+      "candidate_count": 406,
+      "end_ms": 1774742400000,
+      "failed_transactions_excluded": 2,
+      "first_block": 24551712,
+      "known_rows": 50,
+      "label_counts": {
+        "binance_hot": 22,
+        "bybit_hot": 1,
+        "coinbase_hot": 10,
+        "kraken_hot": 17,
+        "unknown": 350
+      },
+      "label_coverage": 0.125,
+      "scan_first_block": 24551712,
+      "scan_last_block": 24552231,
+      "scanned_blocks": 520,
+      "selected_rows": 400,
+      "start_ms": 1772236800000,
+      "successful_qualified_count": 404
+    },
+    {
+      "anchor_before": {
+        "hash": "0xbbf32ea469e45dc112d4623b243806c7316a3686b022c6200c977309801a4e9a",
+        "number": 24759518,
+        "timestamp": 1774742399
+      },
+      "candidate_count": 401,
+      "end_ms": 1777420800000,
+      "failed_transactions_excluded": 0,
+      "first_block": 24759519,
+      "known_rows": 55,
+      "label_counts": {
+        "binance_hot": 27,
+        "bybit_hot": 3,
+        "coinbase_hot": 20,
+        "kraken_hot": 5,
+        "unknown": 345
+      },
+      "label_coverage": 0.1375,
+      "scan_first_block": 24759519,
+      "scan_last_block": 24760238,
+      "scanned_blocks": 720,
+      "selected_rows": 400,
+      "start_ms": 1774742400000,
+      "successful_qualified_count": 401
+    },
+    {
+      "anchor_before": {
+        "hash": "0x59979c415f38d1944824733714bf042bdfe22626c6211f8c2344e45aa2a665f3",
+        "number": 24982011,
+        "timestamp": 1777420799
+      },
+      "candidate_count": 416,
+      "end_ms": 1780012800000,
+      "failed_transactions_excluded": 1,
+      "first_block": 24982012,
+      "known_rows": 58,
+      "label_counts": {
+        "binance_hot": 27,
+        "bitfinex_hot": 2,
+        "coinbase_hot": 24,
+        "kraken_hot": 5,
+        "unknown": 342
+      },
+      "label_coverage": 0.145,
+      "scan_first_block": 24982012,
+      "scan_last_block": 24982571,
+      "scanned_blocks": 560,
+      "selected_rows": 400,
+      "start_ms": 1777420800000,
+      "successful_qualified_count": 415
+    },
+    {
+      "anchor_before": {
+        "hash": "0x96a9f1b2eadc0384dced2425e3f3521d48e1f4899d752223120269099c09904e",
+        "number": 25197290,
+        "timestamp": 1780012799
+      },
+      "candidate_count": 406,
+      "end_ms": 1782691200000,
+      "failed_transactions_excluded": 0,
+      "first_block": 25197291,
+      "known_rows": 48,
+      "label_counts": {
+        "binance_hot": 17,
+        "coinbase_hot": 20,
+        "kraken_hot": 11,
+        "unknown": 352
+      },
+      "label_coverage": 0.12,
+      "scan_first_block": 25197291,
+      "scan_last_block": 25197670,
+      "scanned_blocks": 380,
+      "selected_rows": 400,
+      "start_ms": 1780012800000,
+      "successful_qualified_count": 406
+    },
+    {
+      "anchor_before": {
+        "hash": "0xcb870be2dfd86fd716781776c4df36933537f07aad62df094e65ff139b4f1dae",
+        "number": 25419597,
+        "timestamp": 1782691199
+      },
+      "candidate_count": 406,
+      "end_ms": 1785283200000,
+      "failed_transactions_excluded": 0,
+      "first_block": 25419598,
+      "known_rows": 67,
+      "label_counts": {
+        "binance_hot": 31,
+        "coinbase_hot": 24,
+        "kraken_hot": 12,
+        "unknown": 333
+      },
+      "label_coverage": 0.1675,
+      "scan_first_block": 25419598,
+      "scan_last_block": 25420237,
+      "scanned_blocks": 640,
+      "selected_rows": 400,
+      "start_ms": 1782691200000,
+      "successful_qualified_count": 406
+    },
+    {
+      "anchor_before": {
+        "hash": "0xc1132fe4924555d8faac9dfaa7b125044efcdbf7db8ea0f4faec9845d94c93cf",
+        "number": 25634763,
+        "timestamp": 1785283199
+      },
+      "candidate_count": 405,
+      "end_ms": 1787961600000,
+      "failed_transactions_excluded": 3,
+      "first_block": 25634764,
+      "known_rows": 51,
+      "label_counts": {
+        "binance_hot": 24,
+        "bitfinex_hot": 2,
+        "bybit_hot": 3,
+        "coinbase_hot": 16,
+        "kraken_hot": 6,
+        "unknown": 349
+      },
+      "label_coverage": 0.1275,
+      "scan_first_block": 25634764,
+      "scan_last_block": 25635243,
+      "scanned_blocks": 480,
+      "selected_rows": 400,
+      "start_ms": 1785283200000,
+      "successful_qualified_count": 402
+    },
+    {
+      "anchor_before": {
+        "hash": "0xefb45989f13d48f0a7953da6db003a8676241949531189b69cd25543b6ebc6a2",
+        "number": 25857181,
+        "timestamp": 1787961599
+      },
+      "candidate_count": 406,
+      "end_ms": 1790640000000,
+      "failed_transactions_excluded": 0,
+      "first_block": 25857182,
+      "known_rows": 58,
+      "label_counts": {
+        "binance_hot": 41,
+        "bitfinex_hot": 2,
+        "coinbase_hot": 9,
+        "kraken_hot": 6,
+        "unknown": 342
+      },
+      "label_coverage": 0.145,
+      "scan_first_block": 25857182,
+      "scan_last_block": 25857781,
+      "scanned_blocks": 600,
+      "selected_rows": 400,
+      "start_ms": 1787961600000,
+      "successful_qualified_count": 406
+    },
+    {
+      "anchor_before": {
+        "hash": "0x31868801c3f7242338e7f191929032c3fc9387e9ec07ace2c0264f13c7914bae",
+        "number": 26079396,
+        "timestamp": 1790639999
+      },
+      "candidate_count": 407,
+      "end_ms": 1793232000000,
+      "failed_transactions_excluded": 1,
+      "first_block": 26079397,
+      "known_rows": 94,
+      "label_counts": {
+        "binance_hot": 46,
+        "bitfinex_hot": 7,
+        "coinbase_hot": 29,
+        "kraken_hot": 12,
+        "unknown": 306
+      },
+      "label_coverage": 0.235,
+      "scan_first_block": 26079397,
+      "scan_last_block": 26079876,
+      "scanned_blocks": 480,
+      "selected_rows": 400,
+      "start_ms": 1790640000000,
+      "successful_qualified_count": 406
+    },
+    {
+      "anchor_before": {
+        "hash": "0x15d704c1e8ff07b06f53da8e0b5f9b10f8cc02aa5934fbc870cfcc76c16a2a6f",
+        "number": 26294679,
+        "timestamp": 1793231999
+      },
+      "candidate_count": 403,
+      "end_ms": 1795910400000,
+      "failed_transactions_excluded": 3,
+      "first_block": 26294680,
+      "known_rows": 80,
+      "label_counts": {
+        "binance_hot": 34,
+        "bitfinex_hot": 9,
+        "coinbase_hot": 24,
+        "kraken_hot": 13,
+        "unknown": 320
+      },
+      "label_coverage": 0.2,
+      "scan_first_block": 26294680,
+      "scan_last_block": 26295259,
+      "scanned_blocks": 580,
+      "selected_rows": 400,
+      "start_ms": 1793232000000,
+      "successful_qualified_count": 400
+    }
+  ]
 }

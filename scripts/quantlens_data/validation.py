@@ -20,7 +20,7 @@ ADDRESS = re.compile(r"0x[0-9a-f]{40}\Z")
 TX_HASH = re.compile(r"0x[0-9a-f]{64}\Z")
 INTEGER = re.compile(r"(?:0|[1-9][0-9]*)\Z")
 NUMBER = re.compile(r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?\Z")
-LABELS = {"binance_hot", "coinbase_hot", "okx_hot", "kraken_hot", "bybit_hot", "unknown"}
+LABELS = {"binance_hot", "coinbase_hot", "okx_hot", "kraken_hot", "bybit_hot", "bitfinex_hot", "unknown"}
 
 
 class ValidationFailure(ContractError):

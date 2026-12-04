@@ -46,6 +46,10 @@ def csv_bytes(header, rows):
 def atomic_write(path, payload, validator=None, immutable=False):
     path = native_path(path)
     expected_hash = sha256_bytes(payload)
+    if path.exists() and sha256_file(path) == expected_hash:
+        if validator is not None:
+            validator(path)
+        return expected_hash
     if path.exists() and immutable:
         if sha256_file(path) != expected_hash:
             raise IntegrityError(f"Refusing to overwrite immutable snapshot: {path}")

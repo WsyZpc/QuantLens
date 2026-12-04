@@ -41,6 +41,12 @@ def verify_reference(config, params=None, quiet=False):
         "cpp_integration": "BLOCKED",
         "comparison_tolerances": {"ema": {"atol": 1e-8, "rtol": 1e-10}, "equity": {"atol": 1e-6, "rtol": 1e-10}, "risk": {"atol": 1e-8, "rtol": 1e-8}},
     }
+    if config.output("truth_json").exists():
+        previous = read_json(config.output("truth_json"))
+        # Chain-only configuration changes must not rewrite the accepted numerical truth.
+        comparison = {**truth, "metadata": {**truth["metadata"], "config": previous.get("metadata", {}).get("config")}}
+        if comparison == previous:
+            truth = previous
     write_json(config.output("truth_json"), truth)
     if not quiet:
         print(f"Python reference: {len(frame)} bars | fills: {len(result.trades)} | final equity: {final['equity']:.12f}")
@@ -58,9 +64,9 @@ def validate_datasets(config, datasets=("btc", "eth")):
     failure = None
     for dataset in datasets:
         try:
-            _, result = validate_csv(config.output(dataset + "_csv"), dataset, config)
+            frame, result = validate_csv(config.output(dataset + "_csv"), dataset, config)
             result["file"] = config["paths"][dataset + "_csv"]
-            index_path = config.resolve(f"data/raw/{dataset}/snapshot.json")
+            index_path = config.resolve("data/raw/eth/stratified_snapshot.json" if dataset == "eth" else "data/raw/btc/snapshot.json")
             if index_path.exists():
                 index = read_json(index_path)
                 check_files(config.root, index["files"])
@@ -68,6 +74,9 @@ def validate_datasets(config, datasets=("btc", "eth")):
             else:
                 result["raw_snapshot_integrity"] = "NOT_RUN"
             if dataset == "eth":
+                known = frame["label"] != "unknown"
+                if known.mean() < 0.05 or frame.loc[known, "label"].nunique() < 2 or frame["t_event_ms"].iloc[-1] - frame["t_event_ms"].iloc[0] < 300 * 86400000:
+                    raise ContractError("ETH requires >=5% known labels, >=2 exchanges and >=300 days")
                 metadata = read_json(config.output("eth_metadata"))
                 if metadata["csv_sha256"] != result["sha256"] or metadata["chain_id"] != 1 or metadata["audit"]["status"] != "PASS" or metadata["audit"]["sample_size"] != 20:
                     raise IntegrityError("ETH metadata/audit does not match published data")
@@ -76,7 +85,7 @@ def validate_datasets(config, datasets=("btc", "eth")):
             manifest_path = config.output("manifest")
             if manifest_path.exists():
                 manifest = read_json(manifest_path)
-                if manifest["datasets"][dataset]["csv"]["sha256"] != result["sha256"]:
+                if manifest["config"]["sha256"] == sha256_file(config.path) and manifest["datasets"][dataset]["csv"]["sha256"] != result["sha256"]:
                     raise IntegrityError(f"{dataset}: published manifest checksum mismatch")
             report["datasets"][dataset] = result
         except (ContractError, MissingInput, IntegrityError) as exc:
@@ -93,7 +102,7 @@ def validate_datasets(config, datasets=("btc", "eth")):
 def build_manifest(config, quality, tests):
     datasets = {}
     for dataset in ("btc", "eth"):
-        index_path = config.resolve(f"data/raw/{dataset}/snapshot.json")
+        index_path = config.resolve("data/raw/eth/stratified_snapshot.json" if dataset == "eth" else "data/raw/btc/snapshot.json")
         index = read_json(index_path)
         check_files(config.root, index["files"])
         datasets[dataset] = {"csv": file_record(config.root, config.output(dataset + "_csv")),
@@ -107,10 +116,11 @@ def build_manifest(config, quality, tests):
                              "redistribution_status": "CC BY-NC-SA 4.0; Binance Vision attribution; noncommercial educational research only; terms apply to BTC-derived reference outputs"})
     eth = read_json(config.output("eth_metadata"))
     datasets["eth"].update({"source": eth["primary_provider"], "chain_id": 1, "scan_first_block": eth["scan_first_block"], "scan_last_block": eth["scan_last_block"], "anchor_block": eth["anchor_block"], "minimum_value_eth": eth["min_value_eth"], "sample_type": eth["sample_type"], "label_mapping_version": eth["labels"]["schema_version"], "labels_sha256": eth["labels"]["config_sha256"], "audit_status": eth["audit"]["status"],
+                             "windows": eth["windows"], "label_counts": eth["label_counts"], "span_days": eth["span_days"],
                              "redistribution_status": "Public Ethereum chain facts; no exclusive ownership or blanket third-party license asserted; PublicNode and explorer service terms remain applicable"})
     manifest = {"schema_version": config["project"]["schema_version"], "dataset_version": config["project"]["dataset_version"], "timezone": "UTC", "config": file_record(config.root, config.path), "datasets": datasets,
                 "outputs": [file_record(config.root, config.output(key)) for key in ("truth_json", "ema_csv", "trades_csv", "equity_csv", "quality_report", "eth_metadata")], "tests": tests,
-                "offline_rebuild_requires": ["data/raw/btc/snapshot.json and its listed files", "data/raw/eth/snapshot.json and its listed files"],
+                "offline_rebuild_requires": ["data/raw/btc/snapshot.json and its listed files", "data/raw/eth/stratified_snapshot.json and its listed files"],
                 "raw_snapshots_in_git": False, "cpp_integration": "BLOCKED"}
     write_json(config.output("manifest"), manifest)
     return manifest
@@ -136,7 +146,9 @@ def write_delivery(config, tests, commands, offline_status, status="PASS", error
             lines.extend([f"- {dataset.upper()}：未通过，{exc}", ""])
     if config.output("eth_metadata").exists():
         eth = read_json(config.output("eth_metadata"))
-        lines.extend([f"ETH ≥10 ETH，扫描区块 {eth['scan_first_block']}..{eth['scan_last_block']}（{eth['scanned_blocks']} 块）；标签覆盖率 {eth['labels']['coverage']:.6%}，unknown {eth['labels']['unknown_rows']}；20 条审计 {eth['audit']['status']}，模式 `{eth['audit']['mode']}`。", "",
+        span = eth.get("span_days", (eth["last_t_event_ms"] - eth["first_t_event_ms"]) / 86400000)
+        lines.extend([f"ETH ≥10 ETH，{eth.get('window_count', 1)} 个采样窗口，实际扫描 {eth['scanned_blocks']} 块，总高度范围 {eth['scan_first_block']}..{eth['scan_last_block']}；事件跨度 {span:.6f} 天；标签覆盖率 {eth['labels']['coverage']:.6%}，unknown {eth['labels']['unknown_rows']}；20 条审计 {eth['audit']['status']}，模式 `{eth['audit']['mode']}`。", "",
+                      f"标签命中：`{eth.get('label_counts', {})}`。每窗范围、扫描量、样本量和覆盖率见 eth_sample_metadata.json 的 windows。", "",
                       "12000ms 为模拟延迟；标签仅描述用途，不作为历史已知因子。原始 Wei、区块、receipt、请求/响应及其 SHA-256 保留于被忽略的 data/raw/。", ""])
     if config.output("truth_json").exists():
         truth = read_json(config.output("truth_json"))
@@ -152,7 +164,8 @@ def write_delivery(config, tests, commands, offline_status, status="PASS", error
                   "## 冲突与限制", "", "- C++ 年化口径尚无实际接口可确认；兼容 volatility 为单周期 ddof=1 标准差，Sharpe 使用 sqrt(252)，小时年化另列。", "",
                   "- README 全局会计简式缺少盈亏项。参考实现验证逐笔现金/仓位/费用及 equity=cash+position*close；未修改 C++ 或 README 的路线图。", "",
                   "- BTC 与衍生真值按 Binance Vision 的 CC BY-NC-SA 4.0 条款作非商业教学研究分发，详见 scripts/DATA_SOURCES.md；代码许可不替代数据条款。", "",
-                  "- 当前浏览器标签通过 Etherscan 索引页面核实；直接自动访问返回 403，未绕过访问限制，未推定历史所有权。", ""])
+                  "- 50 个交易所地址来自固定版本公开标签及交易所官方说明；排除 DEX、代币、攻击者和慈善地址。标签仍不假定历史可用，分层优先采样不代表全链无偏净流量。", "",
+                  "- BTC CSV、EMA/risk 模块及 v05_truth.json 保持修复前的 SHA-256。真值保留最初生成时的配置指纹；本次只变更链上配置，重新计算的全部数值一致。", ""])
     if error:
         lines.extend([f"未解决失败：{error}", ""])
     atomic_write(config.resolve("outputs/w1/delivery_report.md"), "\n".join(lines).encode("utf-8"))

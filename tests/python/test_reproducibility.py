@@ -31,3 +31,16 @@ def test_reference_csv_json_reproducibility_without_raw(config, config_data, tmp
     assert str(tmp_path).encode() not in cfg.output("truth_json").read_bytes()
     with pytest.raises(MissingInput):
         fetch_btc(cfg, HttpClient(cfg["http"], offline=True))
+
+
+def test_chain_only_config_change_preserves_accepted_truth(config, config_data, tmp_path):
+    cfg = Config(config_data, root=tmp_path)
+    cfg.output("btc_csv").parent.mkdir(parents=True, exist_ok=True)
+    cfg.path.parent.mkdir(parents=True, exist_ok=True)
+    cfg.output("truth_json").parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(config.output("btc_csv"), cfg.output("btc_csv"))
+    shutil.copyfile(config.output("truth_json"), cfg.output("truth_json"))
+    cfg.path.write_text(config.path.read_text(encoding="utf-8").replace("max_scan_blocks = 10000", "max_scan_blocks = 9999"), encoding="utf-8", newline="\n")
+    before = cfg.output("truth_json").read_bytes()
+    verify_reference(cfg, quiet=True)
+    assert cfg.output("truth_json").read_bytes() == before

@@ -4,11 +4,11 @@ from unittest.mock import Mock
 import pytest
 
 from fixtures.eth_cases import RECIPIENT, SENDER, block, receipt, transaction
-from quantlens_data.config import Config
+from quantlens_data.config import Config, utc_ms
 from quantlens_data.errors import ContractError, IntegrityError, MissingInput, SourceError
 from quantlens_data.http_client import HttpClient
 from quantlens_data.io_utils import atomic_write, read_json, write_json
-from quantlens_data.onchain import RpcError, RpcSource, WEI, assign_label, audit_transfers, candidate, canonical_transfer, fetch_eth, locate_anchor, match_batch, probe_rpc, select_transfers, wei_to_eth
+from quantlens_data.onchain import RpcError, RpcSource, WEI, assign_label, audit_transfers, candidate, canonical_transfer, fetch_eth, locate_anchor, match_batch, probe_rpc, sampling_windows, select_transfers, wei_to_eth
 
 
 def test_wei_exact_and_threshold():
@@ -181,10 +181,22 @@ def test_anchor_is_last_finalized_block_before_end():
 
 @pytest.mark.parametrize("break_audit", [False, True])
 def test_complete_scan_publishes_only_after_full_audit(config_data, tmp_path, monkeypatch, break_audit):
-    config_data["onchain"]["max_scan_blocks"] = 20
+    config_data["onchain"]["max_scan_blocks"] = 40
+    config_data["onchain"]["target_rows"] = 2400
     cfg = Config(config_data, root=tmp_path)
-    write_json(cfg.resolve("scripts/config/exchange_labels.json"), {"schema_version": "1.0", "addresses": {}})
+    labels = {address: {"address": address, "label": label, "source_url": "https://example.test/fixture", "observed_at_utc": "2026-12-04T00:00:00Z", "valid_from_utc": "2026-12-04T00:00:00Z"} for address, label in ((SENDER, "binance_hot"), (RECIPIENT, "coinbase_hot"))}
+    write_json(cfg.resolve("scripts/config/exchange_labels.json"), {"schema_version": "1.0", "addresses": labels})
     txs = {}
+    starts = [utc_ms("2025-11-29T01:00:00Z"), utc_ms("2026-10-29T01:00:00Z")]
+
+    def fixture_block(height, full=False):
+        group = int(height >= 2000)
+        result = block(height, count=101 if full else 0)
+        result["timestamp"] = hex(starts[group] // 1000 + (height - (1001 + 1000 * group)) * 12)
+        for index, tx in enumerate(result["transactions"]):
+            if index % 2:
+                tx["to"] = "0x" + "3" * 40
+        return result
 
     class FixtureRpc:
         def __init__(self, config, client, url):
@@ -197,7 +209,7 @@ def test_complete_scan_publishes_only_after_full_audit(config_data, tmp_path, mo
                     result = "0x1"
                 elif method == "eth_getBlockByNumber":
                     height = 1000 if params[0] == "finalized" else int(params[0], 16)
-                    result = block(height, count=101 if params[1] else 0)
+                    result = fixture_block(height, params[1])
                     txs.update((tx["hash"], tx) for tx in result["transactions"])
                 elif method == "eth_getTransactionReceipt":
                     result = receipt(txs[params[0]])
@@ -212,16 +224,38 @@ def test_complete_scan_publishes_only_after_full_audit(config_data, tmp_path, mo
             return self.batch(calls)
 
     monkeypatch.setattr("quantlens_data.onchain.RpcSource", FixtureRpc)
-    monkeypatch.setattr("quantlens_data.onchain.locate_anchor", lambda *a: {"number": 1000, "hash": block()["hash"], "timestamp": 1795910388})
+    monkeypatch.setattr("quantlens_data.onchain.sampling_windows", lambda settings: [{"start_ms": stamp, "end_ms": stamp + 86400000} for stamp in starts])
+    monkeypatch.setattr("quantlens_data.onchain.locate_anchor", lambda rpc, stamp, probe: {"number": 1000 if stamp == starts[0] else 2000, "hash": block(1000 if stamp == starts[0] else 2000)["hash"], "timestamp": (stamp - 12000) // 1000})
     if break_audit:
         with pytest.raises(IntegrityError):
             fetch_eth(cfg, Mock(offline=False))
         assert not cfg.output("eth_csv").exists()
-        assert not cfg.resolve("data/raw/eth/snapshot.json").exists()
+        assert not cfg.resolve("data/raw/eth/stratified_snapshot.json").exists()
     else:
         result = fetch_eth(cfg, Mock(offline=False))
-        assert result["scanned_blocks"] == 20
-        assert result["exported_rows"] == 2020
+        assert result["scanned_blocks"] == 40
+        assert result["exported_rows"] == 2400
+        assert result["span_days"] >= 300
+        assert result["labels"]["coverage"] >= 0.05
+        assert len(result["label_counts"]) == 2
         assert result["audit"]["status"] == "PASS" and result["audit"]["sample_size"] == 20
         assert result["audit"]["mode"] == "independent_provider"
         assert cfg.output("eth_csv").exists()
+
+
+def test_monthly_windows_cover_year_within_btc_closes(config):
+    windows = sampling_windows(config["onchain"])
+    assert len(windows) == 12
+    assert windows[0]["start_ms"] == 1764377999999
+    assert windows[-1]["end_ms"] == 1795910400000
+    assert windows[-1]["start_ms"] - windows[0]["start_ms"] > 300 * 86400000
+    assert all(left["end_ms"] == right["start_ms"] for left, right in zip(windows, windows[1:]))
+
+
+def test_stratified_selection_prioritizes_verified_labels():
+    rows = records(100)
+    for i, row in enumerate(rows):
+        row["label"] = "binance_hot" if i < 10 else "coinbase_hot" if i < 20 else "unknown"
+    selected = select_transfers(rows, target=50, minimum=1, prefer_known=True)
+    assert sum(r["label"] != "unknown" for r in selected) == 20
+    assert {r["label"] for r in selected} == {"binance_hot", "coinbase_hot", "unknown"}

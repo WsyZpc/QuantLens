@@ -71,7 +71,7 @@ class Config:
         exact = {
             "project": {"timezone": "UTC"},
             "market": {"exchange": "binance", "market_type": "spot", "symbol": "BTCUSDT", "interval": "1h", "interval_ms": 3600000, "timestamp_field": "close_time"},
-            "onchain": {"chain_id": 1, "network": "ethereum_mainnet", "asset": "ETH", "min_value_eth": "10.0", "confirmation_delay_ms": 12000, "label_policy": "recipient_first", "sample_type": "recent_qualified_transactions", "availability_mode": "simulated", "minimum_rows": 2000, "maximum_rows": 5000},
+            "onchain": {"chain_id": 1, "network": "ethereum_mainnet", "asset": "ETH", "min_value_eth": "10.0", "confirmation_delay_ms": 12000, "label_policy": "recipient_first", "sample_type": "stratified_temporal", "availability_mode": "simulated", "minimum_rows": 2000, "maximum_rows": 5000},
             "backtest": {"execution_mode": "next_bar_open", "position_mode": "long_only_full_allocation", "signal_mode": "ema_state", "warmup_bars": 0, "force_close_at_end": False, "numeric_type": "float64", "fee_currency": "USDT"},
             "risk": {"ddof": 1, "sharpe_annualization_factor": 252, "hourly_annualization_factor": 8760, "risk_free_rate": 0.0, "minimum_volatility": 1e-12},
             "validation": {"onchain_audit_sample_size": 20},
@@ -96,6 +96,8 @@ class Config:
             raise ConfigError("Fee/slippage must be in [0, 1)")
         if not 2000 <= self["onchain"]["target_rows"] <= 5000 or not 0 < self["onchain"]["max_scan_blocks"] <= 10000:
             raise ConfigError("Invalid onchain scan limits")
+        if type(self["onchain"].get("sampling_windows")) is not int or self["onchain"]["sampling_windows"] not in (12, 24):
+            raise ConfigError("onchain.sampling_windows must be 12 or 24")
         for section in ("http", "validation"):
             if any(value < 0 for value in self[section].values()):
                 raise ConfigError(f"Negative {section} setting")

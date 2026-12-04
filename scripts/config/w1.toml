@@ -27,7 +27,7 @@ network = "ethereum_mainnet"
 chain_id = 1
 asset = "ETH"
 min_value_eth = "10.0"
-target_rows = 5000
+target_rows = 4800
 minimum_rows = 2000
 maximum_rows = 5000
 confirmation_delay_ms = 12000
@@ -35,7 +35,8 @@ start_utc = "2025-11-29T00:00:00Z"
 end_utc = "2026-11-29T00:00:00Z"
 max_scan_blocks = 10000
 label_policy = "recipient_first"
-sample_type = "recent_qualified_transactions"
+sample_type = "stratified_temporal"
+sampling_windows = 12
 availability_mode = "simulated"
 
 [onchain.sources]

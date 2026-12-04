@@ -14,15 +14,21 @@
 
 采集 chain_id=1 的 finalized 历史区块、外部原生 ETH 交易和成功 receipt；仅纳入 value_wei≥10×10^18 且 from/to 合法的交易。金额先用整数 Wei 比较，再以至少 100 位 Decimal 上下文转换。ERC-20、NFT、内部调用、失败交易、Pending、合约创建不入样。
 
-确定性截取偏向年度截止前最近的合格交易；这不是全年均匀随机样本。12000ms 是模拟可用延迟，不是历史网络到达时间、真实确认时间或 finalized/Reorg 安全保证。已 finalized 区块与模拟 t_avail_ms 是不同概念。
+修复后的采样使用 12 个按月锚点，二分查找各自的 finalized 历史高度，向后扫描并在窗口内优先保留已知交易所转账，再补充普通大额转账，目标每窗 400 条。总样本 2000–5000 条、跨度至少 300 天、非 unknown 至少 5% 且命中至少两家交易所，事件时间不超出 BTC 首末 close_time。每窗扫描高度、样本量和标签覆盖率保留在 ETH 元数据。该有意优先的样本不代表全链无偏净流量。
+
+12000ms 是模拟可用延迟，不是历史网络到达时间、真实确认时间或 finalized/Reorg 安全保证。已 finalized 区块与模拟 t_avail_ms 是不同概念。
 
 链上事实来源公开可查询；本项目不对全链事实或第三方服务声明独占所有权或一揽子开放许可。使用 RPC 与浏览器服务仍受其各自条款约束。未将 Ethereum 文档的网页许可推定为所有服务数据的许可。
 
 ## 地址标签
 
-`scripts/config/exchange_labels.json` 仅包含可核查的公开浏览器标签。来源包括 [Binance 14](https://etherscan.io/address/0x28c6c06298d514db089934071355e5743bf21d60)、[Coinbase 12](https://etherscan.io/address/0x503828976d22510aad0201ac7ec88293211d23da)、[Kraken 4](https://etherscan.io/address/0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0)。本次通过 Etherscan 索引页面摘录核验；直接自动请求为 403，未绕过限制。`observed_at_utc` 记录核验日的日粒度 UTC 值，不代表精确观测秒。
+`scripts/config/exchange_labels.json` 包含 50 个主网公开地址：Coinbase、OKX、Kraken、Bitfinex 各 12 个，另有 Binance 14 和 Bybit 热钱包。48 个编号/热钱包地址从 [eth-labels 固定版本](https://github.com/dawsbot/eth-labels/tree/d9b21aefeded56f7fce7208d6fa173d128526c1b) 的 Etherscan 主网标签提取，原始 CSV SHA-256 为 `859a2b7bf88dde6ae02ca20425d9a5c814542c83da69eca893bab74464764e91`，只接受 chainId=1 和明确的交易所编号/热钱包名称，排除 DEX 路由、代币、攻击者、慈善以及冷钱包类别。地址表逐条保留浏览器与原始数据 URL。
 
-接收方标签优先，然后发送方，否则 unknown。没有来源的 OKX/Bybit 等地址不添加。当前标签没有历史归属与历史可用性证据，因此所有 `historical_availability_verified` 为 false，标签不会输入历史回测策略。unknown 是有效结果，覆盖率在 ETH 元数据中报告。
+[Binance 14](https://etherscan.io/address/0x28c6c06298d514db089934071355e5743bf21d60) 另有浏览器标签核验；[Bybit 官方钱包说明](https://www.bybit.com/en/help-center/article/Bybit-Wallet-Addresses-Ownership-Explained) 明确列出 Ethereum 地址 `0xf89d7b9c864f589bbf53a82105107622b35eaa40`。`*_hot` 延续 W1 分组命名，对编号归集地址不额外宣称其实际热/冷运维状态。直接自动请求浏览器返回 403，未绕过限制。`observed_at_utc` 为核验日的日粒度 UTC，不是精确观测秒。
+
+接收方标签优先，然后发送方，否则 unknown。当前标签没有历史归属与历史可用性证据，因此所有 `historical_availability_verified` 为 false，标签不会输入历史回测策略。unknown 是有效结果，覆盖率在 ETH 元数据中报告。
+
+标签公开数据遵循其 [MIT 许可](https://github.com/dawsbot/eth-labels/blob/d9b21aefeded56f7fce7208d6fa173d128526c1b/LICENSE)：Copyright (c) 2022 Dawson Botsford。原始 CSV 和许可保存在本地忽略目录 `data/raw/eth/label_sources/`，没有引入外部依赖或新的配置文件。
 
 ## 复现及分发
 

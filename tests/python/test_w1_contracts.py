@@ -48,12 +48,19 @@ def test_actual_eth_transfers_and_audit(config):
     assert (frame["t_avail_ms"] - frame["t_event_ms"] == 12000).all()
     assert (frame["value_eth"] >= 10).all()
     assert (frame["block_num"] > 0).all()
-    assert frame["label"].isin(["binance_hot", "coinbase_hot", "okx_hot", "kraken_hot", "bybit_hot", "unknown"]).all()
+    assert frame["label"].isin(["binance_hot", "coinbase_hot", "okx_hot", "kraken_hot", "bybit_hot", "bitfinex_hot", "unknown"]).all()
+    known = frame["label"] != "unknown"
+    assert known.mean() >= 0.05
+    assert frame.loc[known, "label"].nunique() >= 2
+    assert frame["t_event_ms"].iloc[-1] - frame["t_event_ms"].iloc[0] >= 300 * 86400000
+    assert frame["t_event_ms"].between(1764377999999, 1795910399999).all()
     metadata = json.loads(config.output("eth_metadata").read_text(encoding="utf-8"))
     assert metadata["chain_id"] == 1
     assert metadata["audit"]["status"] == "PASS"
     assert metadata["audit"]["sample_size"] == len(metadata["audit"]["checks"]) == 20
     assert all(check["status"] == "PASS" for check in metadata["audit"]["checks"])
+    assert metadata["window_count"] == len(metadata["windows"]) == 12
+    assert sum(w["selected_rows"] for w in metadata["windows"]) == len(frame)
 
 
 def test_exported_accounting_and_trade_timing(config):

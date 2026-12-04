@@ -1,5 +1,5 @@
 {
-  "config_sha256": "ba8795307a4fbef71edd798393e15987df2217bdb603aaacfede8e6a82ef0e27",
+  "config_sha256": "8b84670e4f11ddd7f5253afc9ea0a75e105b8c3f30909cf3e7eda3d7cfb6bcde",
   "datasets": {
     "btc": {
       "bytes": 517644,
@@ -19,164 +19,164 @@
       "audit": {
         "checks": [
           {
-            "block_hash": "0x8e945085a8ea83c5ea68b039f94c5bb318aa040fdd9e1e2469a7a957141b7527",
-            "block_num": 26512640,
+            "block_hash": "0x1a2e7c37db43661f6076c04d3f062a2be31bc5d017075369861b10b7a7d7796e",
+            "block_num": 23900908,
             "index": 0,
             "status": "PASS",
-            "tx_hash": "0x64d7ffff13151bfe2ece269cad27e9f9659725a763482897071d2230216b8bfd",
-            "value_wei": "63303711110532284416"
+            "tx_hash": "0x1a42ae84641cbd4136211cb41a5239e202901c5bd78b991935aa9d65fe42f7a5",
+            "value_wei": "11241760000000000000"
           },
           {
-            "block_hash": "0x6a187adf7021fed49512b6a4d68caa2331be79ee322d5311bbfe5ee6932f5fdf",
-            "block_num": 26512757,
-            "index": 263,
+            "block_hash": "0xde99ec81199b7f8a01faab5ac7b0e9bd2b13a80e5794bba40286eb233ad9bd2c",
+            "block_num": 23901412,
+            "index": 252,
             "status": "PASS",
-            "tx_hash": "0xd198426146ff5cecd48a8f304e198cc851e1de5f2e611d755e06a2e0e3506691",
-            "value_wei": "23000000000000000000"
+            "tx_hash": "0x12666beb3b635e27a7511930ebccb36d0d44f5c5da1a93a9761c9e7ffb14b939",
+            "value_wei": "13080000000000000000"
           },
           {
-            "block_hash": "0xcce53f57ae02b188f49a1f075fa62443fafaf935d053bcf0f6c9fe353fd272dc",
-            "block_num": 26512876,
-            "index": 526,
+            "block_hash": "0x48d4a9ac7bcdba29e0397d055803290faaeef74e51101ded095df7a2f9844a89",
+            "block_num": 24114778,
+            "index": 505,
             "status": "PASS",
-            "tx_hash": "0xe55b6ce9729be9a8a105b652ef7075ac08449039483ab4d4c9154bb38ac49307",
-            "value_wei": "36032554852996570000"
+            "tx_hash": "0x747025c86b6bf741c6c77bb20c6f477796cf2461f816c8d74ad56baa0beb4fd3",
+            "value_wei": "63999876723248856464"
           },
           {
-            "block_hash": "0x4e0de7a84bf799326bd82177665cc204d2f9829fe57aa02646f2a011b7d72180",
-            "block_num": 26513114,
-            "index": 789,
+            "block_hash": "0xf00a2ba7a18aab7365f5185a042cfbfed5a264f0e4b992906b46a5bee5715e97",
+            "block_num": 24115096,
+            "index": 757,
             "status": "PASS",
-            "tx_hash": "0x81539f120e64690fb51452255a327e7074b853bd5f88b361a4ccda9c8e6a693c",
-            "value_wei": "44247897297470406640"
+            "tx_hash": "0x5b1ccae46fd91b451fe1e82ccec10613c50772a68e5b0d1964a8dc7731491326",
+            "value_wei": "30000000000000000000"
           },
           {
-            "block_hash": "0xcaf2d50377601b7821206d9aadb23f95815202333d7979f17fb44dd08fc90b64",
-            "block_num": 26513365,
-            "index": 1052,
+            "block_hash": "0xb36860d6ee4cfc78a59cb35d20393b4e046d3365a5ef4edf606a2eb1aaa37559",
+            "block_num": 24337085,
+            "index": 1010,
             "status": "PASS",
-            "tx_hash": "0x5b9896aa2ac09d58320318a98d6281149a50258bd0a84b3e911f3466a8efb186",
-            "value_wei": "13005079360000000000"
+            "tx_hash": "0x3507dae4b34b56637f2c3adface90e5441397e15a092ab75e4da2560bab37a9c",
+            "value_wei": "14999764477575336834"
           },
           {
-            "block_hash": "0xc13c56295f01efb019957412992645e16168cf07a42a778bbc5cb745f501d741",
-            "block_num": 26513562,
-            "index": 1315,
+            "block_hash": "0x31c6d6a568fb3ce81284dc7a0d42ed485f1bd4dfd63461847418c1ba93c8487c",
+            "block_num": 24551774,
+            "index": 1262,
             "status": "PASS",
-            "tx_hash": "0x0777723a80e5a3dbb2215dcd5dcc6b381281a77539145e41e9de441b0cfc252d",
-            "value_wei": "18323731056870000000"
+            "tx_hash": "0xe6d76fd9ad830284a56dacec1d31aa5fe51e97894353a404da725d061df25cbd",
+            "value_wei": "16243134461081966592"
           },
           {
-            "block_hash": "0x85a0d8a7c13ac4d6d3089ec3752669e781d019bb7a396fdaad0e6583cfa89a20",
-            "block_num": 26513762,
-            "index": 1578,
+            "block_hash": "0x3b518dd597c63fd4d15858d4188cc668922574d8d7c5d3810d34620cbd3eba78",
+            "block_num": 24552090,
+            "index": 1515,
             "status": "PASS",
-            "tx_hash": "0xac9b2717c01907ff0aafcb47b10aa34e29a8e8dab7cc5ceb03ec4e7c687f6896",
-            "value_wei": "471852850000000000000"
+            "tx_hash": "0xb4c40c13cc8628b341b24cf7abfecee218ac217d465182ea28dba851a21b758a",
+            "value_wei": "82240111720000073916"
           },
           {
-            "block_hash": "0x56be5dcf9d6a5bc9bd1b223008df76f43414bcc88468c69308eeb4512f17d505",
-            "block_num": 26513992,
-            "index": 1841,
+            "block_hash": "0x9e6be73908f35663c888c6d95ef5c35cd4c4de42d30378a8fba9ef9cb06eb38b",
+            "block_num": 24759842,
+            "index": 1768,
             "status": "PASS",
-            "tx_hash": "0x2a8abeb3fe9dba40342a1e1fea956bcea0a393557f5552650e0ec8895afbe73f",
-            "value_wei": "10820000000000000000"
+            "tx_hash": "0xed220e7d389b7f75db456612cabc5772d43352b81846d9404a22005593a323bb",
+            "value_wei": "27740000000000000000"
           },
           {
-            "block_hash": "0x9f47a818bc5b8c306c9edd8323ceec5b1cf0d862962ed1ef49cb478283db14d9",
-            "block_num": 26514328,
-            "index": 2104,
+            "block_hash": "0x5a48723067da50826f19109193bdc69dca47825ea2ccfa673c137b3d3819e380",
+            "block_num": 24982074,
+            "index": 2020,
             "status": "PASS",
-            "tx_hash": "0x6c91d64b5a3a6e80a878679556158699c797d49c3c480abdfd8eb871fbe3d451",
-            "value_wei": "181807760100000000000"
+            "tx_hash": "0xad5040ece34967929d5811a64b999035cc7a13f5098835e9f60600ce94a47975",
+            "value_wei": "160000000000000000000"
           },
           {
-            "block_hash": "0x502d313f4ad7b95ff65d54e20bd6dd5e637b058fcde0c6bd5b1ba08e5e6ba06c",
-            "block_num": 26514560,
-            "index": 2367,
+            "block_hash": "0x5653cde38a908fcfd85ede5655cc41f259338c23241df9204384799bc2537c52",
+            "block_num": 24982414,
+            "index": 2273,
             "status": "PASS",
-            "tx_hash": "0x3432a2ebd9be95bf557e702200715d2bccc412256073fdbc1bd921508344cd91",
-            "value_wei": "52827592055166812160"
-          },
-          {
-            "block_hash": "0x9627ac142d2471ad59f48b73c58549b44cab2d303f897f10ea6f514c6849eaaf",
-            "block_num": 26514803,
-            "index": 2631,
-            "status": "PASS",
-            "tx_hash": "0xd0453cf0713b80bf4c6574a15eee3636841243e610f87c4ab1e095003dd41a69",
-            "value_wei": "10394900000000000000"
-          },
-          {
-            "block_hash": "0x89f9a87e554d3c63b22161c6a281cb865409559722b9e05155df9633f9f725e8",
-            "block_num": 26515091,
-            "index": 2894,
-            "status": "PASS",
-            "tx_hash": "0x020848bc834dd7f8aa84be7343ee5da77562878d00eb414c9d76b38a70215e13",
-            "value_wei": "13111524131920305700"
-          },
-          {
-            "block_hash": "0xd6592f9f0f6fa5d853f90203dc4e0bf96beb1ae232513130d5e035a6974e6c18",
-            "block_num": 26515321,
-            "index": 3157,
-            "status": "PASS",
-            "tx_hash": "0x3b6689f57bfa99af155fd6ae903af97ba3dd26e881310ee3e7186379f2701935",
-            "value_wei": "15091209756900000000"
-          },
-          {
-            "block_hash": "0x278b511f491b2c32380ee14dd38ceb627c3bea18d5a9dc66aab4567b92eae23d",
-            "block_num": 26515656,
-            "index": 3420,
-            "status": "PASS",
-            "tx_hash": "0xe93b0117e2186bdf9acdf003c614db93d357e566430f51daf3d129e76cdcd3fc",
+            "tx_hash": "0xc45a65b1f02edb530f43618ad492de395e38da788b814c4f389cf0ca9d28f46e",
             "value_wei": "10000000000000000000"
           },
           {
-            "block_hash": "0xcf6fc015ca590bf24875d2cb8661944391ce0448106688f24738acd4f1e51ecf",
-            "block_num": 26515892,
-            "index": 3683,
+            "block_hash": "0x93a1250b3c90a2800c1982c6320851bab81a214de73759b2ebeb548f0324111a",
+            "block_num": 25197325,
+            "index": 2525,
             "status": "PASS",
-            "tx_hash": "0x211e67110fb728876f0053132dd49cba70270cd996e677f36d13e16835a52913",
-            "value_wei": "90224204547290152960"
+            "tx_hash": "0x8e373a8f5c259881f2a65f6faa13836b5fdc0076661c6b7b253a6a80886d20f5",
+            "value_wei": "10291523393358489959"
           },
           {
-            "block_hash": "0xa1ec659e51f7efaba8cf8bead2ccb3184ecf3b267db8877bc359d4ed5903e2d7",
-            "block_num": 26516109,
-            "index": 3946,
+            "block_hash": "0xe65b073463d8e635c4b7a652a728039e4211a34a1193a22c0bdebcdf66f12bec",
+            "block_num": 25197644,
+            "index": 2778,
             "status": "PASS",
-            "tx_hash": "0xf5372481b2f3f6c1c32ccd5339f34707c5fa73e1c3b713dfdaaf65aacebc3cea",
-            "value_wei": "16661747920000000000"
+            "tx_hash": "0x9a324633867c16dca6f69de8c922ba629da452a2617a5a88247e24777ca468f0",
+            "value_wei": "523000000000000000000"
           },
           {
-            "block_hash": "0x34dc1c415db1cd0673037f847f243d7f782b02723a06f6e4907c19785d699c12",
-            "block_num": 26516337,
-            "index": 4209,
+            "block_hash": "0x424a09cf0c0b605d50add4df53ed331a75e84edda80319377e82212e912ce16c",
+            "block_num": 25419967,
+            "index": 3030,
             "status": "PASS",
-            "tx_hash": "0x7cffc17182ad9b15b448370bdb44e9a189f633e0b57d7b4b006e6a8f7fb7d99f",
-            "value_wei": "50000013834380615000"
+            "tx_hash": "0x64c9cc84d7bf41ec870c58c778effacdb17b94b75d4559249b32b509a92e353e",
+            "value_wei": "37341915310000000000"
           },
           {
-            "block_hash": "0x34b19de65e7c69d10bdf89da0a9493a71344f8c9c1121241364e87ad9a5aacc6",
-            "block_num": 26516637,
-            "index": 4472,
+            "block_hash": "0xb5ced4a49c19426c1df4245a2f380f6a0b9077816b6c0f9078dfd1b2a754cec0",
+            "block_num": 25634853,
+            "index": 3283,
             "status": "PASS",
-            "tx_hash": "0x987d4e4e80bc5871ca2c2ec9094a6af8b6b29410de9ecd7dabfa0dd51c7a3b36",
-            "value_wei": "34466445580000000000"
+            "tx_hash": "0x4c713a009020d4138bf89a1dea59301b4160c720cf81b9faadabf7fced27a4bf",
+            "value_wei": "21000000000000000000"
           },
           {
-            "block_hash": "0x5f5b6c948a1ffc0a25b69c08d9253d90a1b600d7092d93372fb668c3751a6a27",
-            "block_num": 26516895,
-            "index": 4735,
+            "block_hash": "0x96435c40dca2b589d4e848452c0b0212d4dc7aa98d7b8ece42cd149c34e25639",
+            "block_num": 25635158,
+            "index": 3536,
             "status": "PASS",
-            "tx_hash": "0xed37cba4724e37f078a53877555a39742c3a18d148c781bdb144e521f87ba83a",
-            "value_wei": "11214085034547867148"
+            "tx_hash": "0xe5338534c5a99b95a8e125bdb1916695d7340e74fba6c187e7149496cfa30f58",
+            "value_wei": "100000000000000000000"
           },
           {
-            "block_hash": "0x359111f4503a3f9f5cb93202bc8304cf7dab190a7475d72f6e56ffe16f6a08b2",
-            "block_num": 26517181,
-            "index": 4999,
+            "block_hash": "0x77d3c784491ea8eb5a801c07bc38debc67be52d1748853c5520c175f1c0e79ca",
+            "block_num": 25857483,
+            "index": 3788,
             "status": "PASS",
-            "tx_hash": "0x1239d096c3b840718e9c09841a84b10415f3782f93809c18f4b12b9d10e40bd0",
-            "value_wei": "15208736810000000000"
+            "tx_hash": "0xcd183b50cc5b2b396c13b9e42dedb82192e1f79faf13301f9b78fb4f894685b2",
+            "value_wei": "122973645687500000000"
+          },
+          {
+            "block_hash": "0x5d0e51c6b06c83598033e4d5d6f0c54421a7c46e0e51295b89287f05b3cbdff3",
+            "block_num": 26079461,
+            "index": 4041,
+            "status": "PASS",
+            "tx_hash": "0x9e6b32a08d50749558c3b50f6736bcba2e39e5cf4c0131db7c5c8cc2fe3acb19",
+            "value_wei": "13511121088663360790"
+          },
+          {
+            "block_hash": "0xee61c9f7afbb9ac5753509578dec6e3d867401048cb554c4d8d6b7acc1808e71",
+            "block_num": 26079771,
+            "index": 4293,
+            "status": "PASS",
+            "tx_hash": "0x91caf2e0eed981a2ba1845865e42048d19863fdd1d92e2203133988894f79f26",
+            "value_wei": "49999923852480504000"
+          },
+          {
+            "block_hash": "0x0f352a6dca516056e27e266bc8a03a3dbda7c63bc4f1a48ca90e9455d4958d37",
+            "block_num": 26294946,
+            "index": 4546,
+            "status": "PASS",
+            "tx_hash": "0xff6acbbbbd4f336dd87332d0601f35122b38371cdebff716cd9f3a6cd811a246",
+            "value_wei": "28719400000000000000"
+          },
+          {
+            "block_hash": "0x33daaf2de70523ca8943bbc0656a6781ff5022d7095673705336ab53236a5292",
+            "block_num": 26295257,
+            "index": 4799,
+            "status": "PASS",
+            "tx_hash": "0xcd757a8366a4281cbfdc4ce90baf6113a34e593ea1729b439997806361581432",
+            "value_wei": "63000000000000000000"
           }
         ],
         "mode": "same_provider",
@@ -184,16 +184,16 @@
         "sample_size": 20,
         "status": "PASS"
       },
-      "bytes": 1054866,
+      "bytes": 1012633,
       "error_count": 0,
       "errors": [],
       "file": "data/eth_transfers_sample.csv",
-      "first_t_event_ms": 1795855835000,
+      "first_t_event_ms": 1764378095000,
       "historical_availability_verified": false,
-      "last_t_event_ms": 1795910387000,
+      "last_t_event_ms": 1793239031000,
       "raw_snapshot_integrity": "PASS",
-      "rows": 5000,
-      "sha256": "f9de047b975003c24f9afd3bd88fb62aa59ed995d3e82ca005e35a76ccdf5299",
+      "rows": 4800,
+      "sha256": "998d7758389fc7872cb05b031891cd05da16f03aaa99d4750518931b3606ef18",
       "status": "PASS"
     }
   },

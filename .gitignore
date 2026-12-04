@@ -1,12 +1,13 @@
 /build/
 /out/
 /.vs/
-/.venv/
+.venv/
 /CMakeUserPresets.json
 *.user
 __pycache__/
 *.py[cod]
 /data/raw/
 /data/benchmarks/
-/outputs/w1/logs/
-/.pytest_cache/
+outputs/w1/logs/
+.pytest_cache/
+/scripts.zip

@@ -1,31 +1,461 @@
 {
-  "schema_version": "1.0",
-  "historical_availability_verified": false,
-  "evidence_type": "Etherscan public labels, verified in indexed page excerpts; direct automated requests returned 403",
   "addresses": {
-    "0x28c6c06298d514db089934071355e5743bf21d60": {
-      "address": "0x28c6c06298d514db089934071355e5743bf21d60",
-      "label": "binance_hot",
-      "source_url": "https://etherscan.io/address/0x28c6c06298d514db089934071355e5743bf21d60",
-      "source_label": "Binance 14",
+    "0x02466e547bfdab679fc49e96bbfc62b9747d997c": {
+      "address": "0x02466e547bfdab679fc49e96bbfc62b9747d997c",
+      "label": "coinbase_hot",
       "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Coinbase 8",
+      "source_url": "https://etherscan.io/address/0x02466e547bfdab679fc49e96bbfc62b9747d997c",
       "valid_from_utc": "2026-12-04T00:00:00Z"
     },
-    "0x503828976d22510aad0201ac7ec88293211d23da": {
-      "address": "0x503828976d22510aad0201ac7ec88293211d23da",
-      "label": "coinbase_hot",
-      "source_url": "https://etherscan.io/address/0x503828976d22510aad0201ac7ec88293211d23da",
-      "source_label": "Coinbase 12",
+    "0x05ff6964d21e5dae3b1010d5ae0465b3c450f381": {
+      "address": "0x05ff6964d21e5dae3b1010d5ae0465b3c450f381",
+      "label": "kraken_hot",
       "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Kraken: Hot Wallet 4",
+      "source_url": "https://etherscan.io/address/0x05ff6964d21e5dae3b1010d5ae0465b3c450f381",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x0a869d79a7052c7f1b55a8ebabbea3420f0d1e13": {
+      "address": "0x0a869d79a7052c7f1b55a8ebabbea3420f0d1e13",
+      "label": "kraken_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Kraken 2",
+      "source_url": "https://etherscan.io/address/0x0a869d79a7052c7f1b55a8ebabbea3420f0d1e13",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x1151314c646ce4e0efd76d1af4760ae66a9fe30f": {
+      "address": "0x1151314c646ce4e0efd76d1af4760ae66a9fe30f",
+      "label": "bitfinex_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Bitfinex 1",
+      "source_url": "https://etherscan.io/address/0x1151314c646ce4e0efd76d1af4760ae66a9fe30f",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x1b29dd8ff0eb3240238bf97cafd6edea05d5ba82": {
+      "address": "0x1b29dd8ff0eb3240238bf97cafd6edea05d5ba82",
+      "label": "bitfinex_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Bitfinex 6",
+      "source_url": "https://etherscan.io/address/0x1b29dd8ff0eb3240238bf97cafd6edea05d5ba82",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x236f9f97e0e62388479bf9e5ba4889e46b0273c3": {
+      "address": "0x236f9f97e0e62388479bf9e5ba4889e46b0273c3",
+      "label": "okx_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "OKX 2",
+      "source_url": "https://etherscan.io/address/0x236f9f97e0e62388479bf9e5ba4889e46b0273c3",
       "valid_from_utc": "2026-12-04T00:00:00Z"
     },
     "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0": {
       "address": "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
       "label": "kraken_hot",
-      "source_url": "https://etherscan.io/address/0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
-      "source_label": "Kraken 4",
       "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Kraken 4",
+      "source_url": "https://etherscan.io/address/0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x28c6c06298d514db089934071355e5743bf21d60": {
+      "address": "0x28c6c06298d514db089934071355e5743bf21d60",
+      "label": "binance_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_label": "Binance 14",
+      "source_url": "https://etherscan.io/address/0x28c6c06298d514db089934071355e5743bf21d60",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x2910543af39aba0cd09dbb2d50200b3e800a63d2": {
+      "address": "0x2910543af39aba0cd09dbb2d50200b3e800a63d2",
+      "label": "kraken_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Kraken 1",
+      "source_url": "https://etherscan.io/address/0x2910543af39aba0cd09dbb2d50200b3e800a63d2",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x2c8fbb630289363ac80705a1a61273f76fd5a161": {
+      "address": "0x2c8fbb630289363ac80705a1a61273f76fd5a161",
+      "label": "okx_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "OKX 4",
+      "source_url": "https://etherscan.io/address/0x2c8fbb630289363ac80705a1a61273f76fd5a161",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x30a2ebf10f34c6c4874b0bdd5740690fd2f3b70c": {
+      "address": "0x30a2ebf10f34c6c4874b0bdd5740690fd2f3b70c",
+      "label": "bitfinex_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Bitfinex 7",
+      "source_url": "https://etherscan.io/address/0x30a2ebf10f34c6c4874b0bdd5740690fd2f3b70c",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x36a85757645e8e8aec062a1dee289c7d615901ca": {
+      "address": "0x36a85757645e8e8aec062a1dee289c7d615901ca",
+      "label": "bitfinex_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Bitfinex 10",
+      "source_url": "https://etherscan.io/address/0x36a85757645e8e8aec062a1dee289c7d615901ca",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x3cd751e6b0078be393132286c442345e5dc49699": {
+      "address": "0x3cd751e6b0078be393132286c442345e5dc49699",
+      "label": "coinbase_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Coinbase 4",
+      "source_url": "https://etherscan.io/address/0x3cd751e6b0078be393132286c442345e5dc49699",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x3f7e77b627676763997344a1ad71acb765fc8ac5": {
+      "address": "0x3f7e77b627676763997344a1ad71acb765fc8ac5",
+      "label": "bitfinex_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Bitfinex 8",
+      "source_url": "https://etherscan.io/address/0x3f7e77b627676763997344a1ad71acb765fc8ac5",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x42436286a9c8d63aafc2eebbca193064d68068f2": {
+      "address": "0x42436286a9c8d63aafc2eebbca193064d68068f2",
+      "label": "okx_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "OKX 11",
+      "source_url": "https://etherscan.io/address/0x42436286a9c8d63aafc2eebbca193064d68068f2",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x461249076b88189f8ac9418de28b365859e46bfd": {
+      "address": "0x461249076b88189f8ac9418de28b365859e46bfd",
+      "label": "okx_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "OKX 9",
+      "source_url": "https://etherscan.io/address/0x461249076b88189f8ac9418de28b365859e46bfd",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x4fdd5eb2fb260149a3903859043e962ab89d8ed4": {
+      "address": "0x4fdd5eb2fb260149a3903859043e962ab89d8ed4",
+      "label": "bitfinex_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Bitfinex 5",
+      "source_url": "https://etherscan.io/address/0x4fdd5eb2fb260149a3903859043e962ab89d8ed4",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x503828976d22510aad0201ac7ec88293211d23da": {
+      "address": "0x503828976d22510aad0201ac7ec88293211d23da",
+      "label": "coinbase_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Coinbase 2",
+      "source_url": "https://etherscan.io/address/0x503828976d22510aad0201ac7ec88293211d23da",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x5041ed759dd4afc3a72b8192c143f72f4724081a": {
+      "address": "0x5041ed759dd4afc3a72b8192c143f72f4724081a",
+      "label": "okx_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "OKX 7",
+      "source_url": "https://etherscan.io/address/0x5041ed759dd4afc3a72b8192c143f72f4724081a",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x53d284357ec70ce289d6d64134dfac8e511c8a3d": {
+      "address": "0x53d284357ec70ce289d6d64134dfac8e511c8a3d",
+      "label": "kraken_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Kraken 6",
+      "source_url": "https://etherscan.io/address/0x53d284357ec70ce289d6d64134dfac8e511c8a3d",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x59448fe20378357f206880c58068f095ae63d5a5": {
+      "address": "0x59448fe20378357f206880c58068f095ae63d5a5",
+      "label": "bitfinex_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Bitfinex 9",
+      "source_url": "https://etherscan.io/address/0x59448fe20378357f206880c58068f095ae63d5a5",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x59fae149a8f8ec74d5bc038f8b76d25b136b9573": {
+      "address": "0x59fae149a8f8ec74d5bc038f8b76d25b136b9573",
+      "label": "okx_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "OKX 5",
+      "source_url": "https://etherscan.io/address/0x59fae149a8f8ec74d5bc038f8b76d25b136b9573",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x69a722f0b5da3af02b4a205d6f0c285f4ed8f396": {
+      "address": "0x69a722f0b5da3af02b4a205d6f0c285f4ed8f396",
+      "label": "okx_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "OKX 12",
+      "source_url": "https://etherscan.io/address/0x69a722f0b5da3af02b4a205d6f0c285f4ed8f396",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x6b76f8b1e9e59913bfe758821887311ba1805cab": {
+      "address": "0x6b76f8b1e9e59913bfe758821887311ba1805cab",
+      "label": "coinbase_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Coinbase 9",
+      "source_url": "https://etherscan.io/address/0x6b76f8b1e9e59913bfe758821887311ba1805cab",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x6cc5f688a315f3dc28a7781717a9a798a59fda7b": {
+      "address": "0x6cc5f688a315f3dc28a7781717a9a798a59fda7b",
+      "label": "okx_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "OKX",
+      "source_url": "https://etherscan.io/address/0x6cc5f688a315f3dc28a7781717a9a798a59fda7b",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x71660c4005ba85c37ccec55d0c4493e66fe775d3": {
+      "address": "0x71660c4005ba85c37ccec55d0c4493e66fe775d3",
+      "label": "coinbase_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Coinbase 1",
+      "source_url": "https://etherscan.io/address/0x71660c4005ba85c37ccec55d0c4493e66fe775d3",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x742d35cc6634c0532925a3b844bc454e4438f44e": {
+      "address": "0x742d35cc6634c0532925a3b844bc454e4438f44e",
+      "label": "bitfinex_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Bitfinex 2",
+      "source_url": "https://etherscan.io/address/0x742d35cc6634c0532925a3b844bc454e4438f44e",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec": {
+      "address": "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+      "label": "bitfinex_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Bitfinex: Hot Wallet",
+      "source_url": "https://etherscan.io/address/0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x77696bb39917c91a0c3908d577d5e322095425ca": {
+      "address": "0x77696bb39917c91a0c3908d577d5e322095425ca",
+      "label": "coinbase_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Coinbase 11",
+      "source_url": "https://etherscan.io/address/0x77696bb39917c91a0c3908d577d5e322095425ca",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x7c195d981abfdc3ddecd2ca0fed0958430488e34": {
+      "address": "0x7c195d981abfdc3ddecd2ca0fed0958430488e34",
+      "label": "coinbase_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Coinbase 12",
+      "source_url": "https://etherscan.io/address/0x7c195d981abfdc3ddecd2ca0fed0958430488e34",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x876eabf441b2ee5b5b0554fd502a8e0600950cfa": {
+      "address": "0x876eabf441b2ee5b5b0554fd502a8e0600950cfa",
+      "label": "bitfinex_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Bitfinex 3",
+      "source_url": "https://etherscan.io/address/0x876eabf441b2ee5b5b0554fd502a8e0600950cfa",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x89e51fa8ca5d66cd220baed62ed01e8951aa7c40": {
+      "address": "0x89e51fa8ca5d66cd220baed62ed01e8951aa7c40",
+      "label": "kraken_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Kraken 7",
+      "source_url": "https://etherscan.io/address/0x89e51fa8ca5d66cd220baed62ed01e8951aa7c40",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x98ec059dc3adfbdd63429454aeb0c990fba4a128": {
+      "address": "0x98ec059dc3adfbdd63429454aeb0c990fba4a128",
+      "label": "okx_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "OKX 6",
+      "source_url": "https://etherscan.io/address/0x98ec059dc3adfbdd63429454aeb0c990fba4a128",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xa7efae728d2936e78bda97dc267687568dd593f3": {
+      "address": "0xa7efae728d2936e78bda97dc267687568dd593f3",
+      "label": "okx_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "OKX 3",
+      "source_url": "https://etherscan.io/address/0xa7efae728d2936e78bda97dc267687568dd593f3",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43": {
+      "address": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+      "label": "coinbase_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Coinbase 10",
+      "source_url": "https://etherscan.io/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xb5d85cbf7cb3ee0d56b3bb207d5fc4b82f43f511": {
+      "address": "0xb5d85cbf7cb3ee0d56b3bb207d5fc4b82f43f511",
+      "label": "coinbase_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Coinbase 5",
+      "source_url": "https://etherscan.io/address/0xb5d85cbf7cb3ee0d56b3bb207d5fc4b82f43f511",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xc5451b523d5fffe1351337a221688a62806ad91a": {
+      "address": "0xc5451b523d5fffe1351337a221688a62806ad91a",
+      "label": "okx_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "OKX 10",
+      "source_url": "https://etherscan.io/address/0xc5451b523d5fffe1351337a221688a62806ad91a",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xc56fefd1028b0534bfadcdb580d3519b5586246e": {
+      "address": "0xc56fefd1028b0534bfadcdb580d3519b5586246e",
+      "label": "bitfinex_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Bitfinex 11",
+      "source_url": "https://etherscan.io/address/0xc56fefd1028b0534bfadcdb580d3519b5586246e",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xc6bed363b30df7f35b601a5547fe56cd31ec63da": {
+      "address": "0xc6bed363b30df7f35b601a5547fe56cd31ec63da",
+      "label": "kraken_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Kraken 8",
+      "source_url": "https://etherscan.io/address/0xc6bed363b30df7f35b601a5547fe56cd31ec63da",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xcba38020cd7b6f51df6afaf507685add148f6ab6": {
+      "address": "0xcba38020cd7b6f51df6afaf507685add148f6ab6",
+      "label": "okx_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "OKX 8",
+      "source_url": "https://etherscan.io/address/0xcba38020cd7b6f51df6afaf507685add148f6ab6",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xcc282e2004428939ee5149a9e7872f0b4d5d5ec7": {
+      "address": "0xcc282e2004428939ee5149a9e7872f0b4d5d5ec7",
+      "label": "kraken_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Kraken: Hot Wallet 3",
+      "source_url": "https://etherscan.io/address/0xcc282e2004428939ee5149a9e7872f0b4d5d5ec7",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xd688aea8f7d450909ade10c47faa95707b0682d9": {
+      "address": "0xd688aea8f7d450909ade10c47faa95707b0682d9",
+      "label": "coinbase_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Coinbase 7",
+      "source_url": "https://etherscan.io/address/0xd688aea8f7d450909ade10c47faa95707b0682d9",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xdcd0272462140d0a3ced6c4bf970c7641f08cd2c": {
+      "address": "0xdcd0272462140d0a3ced6c4bf970c7641f08cd2c",
+      "label": "bitfinex_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Bitfinex 4",
+      "source_url": "https://etherscan.io/address/0xdcd0272462140d0a3ced6c4bf970c7641f08cd2c",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xddfabcdc4d8ffc6d5beaf154f18b778f892a0740": {
+      "address": "0xddfabcdc4d8ffc6d5beaf154f18b778f892a0740",
+      "label": "coinbase_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Coinbase 3",
+      "source_url": "https://etherscan.io/address/0xddfabcdc4d8ffc6d5beaf154f18b778f892a0740",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xe853c56864a2ebe4576a807d26fdc4a0ada51919": {
+      "address": "0xe853c56864a2ebe4576a807d26fdc4a0ada51919",
+      "label": "kraken_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Kraken 3",
+      "source_url": "https://etherscan.io/address/0xe853c56864a2ebe4576a807d26fdc4a0ada51919",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xe9f7ecae3a53d2a67105292894676b00d1fab785": {
+      "address": "0xe9f7ecae3a53d2a67105292894676b00d1fab785",
+      "label": "kraken_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Kraken: Hot Wallet",
+      "source_url": "https://etherscan.io/address/0xe9f7ecae3a53d2a67105292894676b00d1fab785",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xeb2629a2734e272bcc07bda959863f316f4bd4cf": {
+      "address": "0xeb2629a2734e272bcc07bda959863f316f4bd4cf",
+      "label": "coinbase_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Coinbase 6",
+      "source_url": "https://etherscan.io/address/0xeb2629a2734e272bcc07bda959863f316f4bd4cf",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xf30ba13e4b04ce5dc4d254ae5fa95477800f0eb0": {
+      "address": "0xf30ba13e4b04ce5dc4d254ae5fa95477800f0eb0",
+      "label": "kraken_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Kraken: Hot Wallet 2",
+      "source_url": "https://etherscan.io/address/0xf30ba13e4b04ce5dc4d254ae5fa95477800f0eb0",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xf89d7b9c864f589bbf53a82105107622b35eaa40": {
+      "address": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+      "label": "bybit_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_label": "Bybit: Hot Wallet (Ethereum)",
+      "source_url": "https://www.bybit.com/en/help-center/article/Bybit-Wallet-Addresses-Ownership-Explained",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0xfa52274dd61e1643d2205169732f29114bc240b3": {
+      "address": "0xfa52274dd61e1643d2205169732f29114bc240b3",
+      "label": "kraken_hot",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "source_dataset_url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv",
+      "source_label": "Kraken 5",
+      "source_url": "https://etherscan.io/address/0xfa52274dd61e1643d2205169732f29114bc240b3",
       "valid_from_utc": "2026-12-04T00:00:00Z"
     }
+  },
+  "evidence_type": "Named mainnet exchange/hot wallets from Etherscan public labels, with pinned eth-labels provenance; Binance and Bybit separately verified. Excludes DEX routers, tokens, exploiters and charity labels.",
+  "historical_availability_verified": false,
+  "label_semantics": "Legacy *_hot denotes the named exchange wallet group; public numbered wallets are not a proof of operational hot/cold status. Descriptive only, no historical-availability claim.",
+  "schema_version": "1.0",
+  "source_dataset": {
+    "commit": "d9b21aefeded56f7fce7208d6fa173d128526c1b",
+    "sha256": "859a2b7bf88dde6ae02ca20425d9a5c814542c83da69eca893bab74464764e91",
+    "url": "https://raw.githubusercontent.com/dawsbot/eth-labels/d9b21aefeded56f7fce7208d6fa173d128526c1b/data/csv/accounts.csv"
   }
 }
