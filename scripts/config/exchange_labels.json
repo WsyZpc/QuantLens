@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "historical_availability_verified": false,
+  "evidence_type": "Etherscan public labels, verified in indexed page excerpts; direct automated requests returned 403",
+  "addresses": {
+    "0x28c6c06298d514db089934071355e5743bf21d60": {
+      "address": "0x28c6c06298d514db089934071355e5743bf21d60",
+      "label": "binance_hot",
+      "source_url": "https://etherscan.io/address/0x28c6c06298d514db089934071355e5743bf21d60",
+      "source_label": "Binance 14",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x503828976d22510aad0201ac7ec88293211d23da": {
+      "address": "0x503828976d22510aad0201ac7ec88293211d23da",
+      "label": "coinbase_hot",
+      "source_url": "https://etherscan.io/address/0x503828976d22510aad0201ac7ec88293211d23da",
+      "source_label": "Coinbase 12",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    },
+    "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0": {
+      "address": "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
+      "label": "kraken_hot",
+      "source_url": "https://etherscan.io/address/0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
+      "source_label": "Kraken 4",
+      "observed_at_utc": "2026-12-04T00:00:00Z",
+      "valid_from_utc": "2026-12-04T00:00:00Z"
+    }
+  }
+}

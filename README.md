@@ -80,12 +80,39 @@ $env:PATH = "$qt\bin;$env:PATH"
 也可以在 Visual Studio 打开 `build/vs2026/` 下生成的解决方案，按 **F5** 调试 `QuantLensApp`。当前骨架可启动主窗口，路线图中的功能由后续分支实现。
 
 ### 3. Python 数据与校验环境（可选）
-```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate  |  macOS/Linux: source .venv/bin/activate
-pip install pandas numpy requests
-python scripts/verify_v05.py
+
+`ai/w1-data` 提供 W1 离线数据管道与独立 Python 参考实现，使用 **CPython 3.12**。在仓库根目录执行（无需激活虚拟环境）：
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-python.txt
+.\.venv\Scripts\python.exe scripts/run_w1.py
 ```
+
+Linux/macOS 使用 `python3.12 -m venv .venv`，后续将 `.\.venv\Scripts\python.exe` 替换为 `.venv/bin/python`。本次实际验证版本为 Python 3.12.16，直接依赖精确版本见 `requirements-python.txt`。
+
+各阶段可独立执行：
+
+```powershell
+.\.venv\Scripts\python.exe scripts/fetch_btc_1h.py
+.\.venv\Scripts\python.exe scripts/fetch_eth_transfers.py
+.\.venv\Scripts\python.exe scripts/validate_data.py --dataset all
+.\.venv\Scripts\python.exe scripts/verify_v05.py
+.\.venv\Scripts\python.exe -m pytest -v tests/python
+.\.venv\Scripts\python.exe scripts/run_w1.py --offline
+```
+
+配置位于 `scripts/config/w1.toml`，路径相对仓库根目录解析；CLI 支持 `--config` 和 `--verbose`。采集入口支持 `--offline`；`verify_v05.py` 支持 `--fast-period`、`--slow-period`、`--initial-capital`、`--fee-rate` 和 `--slippage-rate` 覆盖。参数覆盖会重写真值，正式验收使用冻结默认参数。
+
+- BTC：Binance Spot BTCUSDT 1h，开盘范围 `[2025-11-29, 2026-11-29)`，恰好 8,760 根已收盘 K 线。优先官方归档及 SHA-256，缺失归档才使用官方 REST。事件时间为 close_time；2025 年起归档微秒按官方元数据转为整数毫秒。
+- ETH：Ethereum Mainnet 原生外部成功转账，≥10 ETH，从年度截止前最后一个 finalized 区块向过去确定性扫描；完整批次后达到 5,000 条停止，最多 10,000 区块；2,000–4,999 条仅在完整扫描到边界/上限后允许交付。验证每笔 receipt，并对最终排序样本均匀抽检 20 条。样本不代表全年无偏统计。
+- 参考策略：EMA(12/26) 状态信号，当前收盘生成订单、下一根开盘成交；手续费 0.0004、滑点 0.0001，末尾不强制平仓。兼容 Sharpe 使用 `sqrt(252)`，单周期波动率使用 `ddof=1`；小时年化指标另外命名。
+
+产物在 `outputs/w1/`：真值 JSON、EMA/成交/权益逐行 CSV、质量报告、数据 manifest、ETH 元数据和交付报告。**当前 C++ 联调为 BLOCKED**：仓库骨架尚无对应加载/EMA/回测/风险逐行接口。Python 测试通过不代表跨语言联调完成。
+
+原始 ZIP、RPC 请求/响应及其哈希保留在被 Git 忽略的 `data/raw/`，日志在 `outputs/w1/logs/`。已有完整原始快照时，`run_w1.py --offline` 禁止联网并重建正式 CSV 与真值；缺少快照返回非零退出码。新 clone 不包含这些快照，仍可运行 `validate_data.py`、`verify_v05.py` 和普通离线测试；报告会将缺失原始快照的核验标记为 NOT_RUN。完整复现需先采集或另行取得 manifest 对应快照。
+
+BTC 数据及其衍生真值按 **Binance Vision / CC BY-NC-SA 4.0** 作非商业教学研究分发；归一化与计算内容包含修改。ETH 为公开主网链上事实，地址标签仅用于描述，不假定在历史时点已知。具体来源、变换、条款和限制见 [数据来源说明](scripts/DATA_SOURCES.md)。
 
 ---
 

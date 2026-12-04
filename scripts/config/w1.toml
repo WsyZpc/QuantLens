@@ -1,0 +1,93 @@
+[project]
+name = "QuantLens"
+phase = "W1"
+schema_version = "v0.5"
+dataset_version = "w1-v1.0.0"
+timezone = "UTC"
+
+[market]
+exchange = "binance"
+market_type = "spot"
+symbol = "BTCUSDT"
+interval = "1h"
+start_utc = "2025-11-29T00:00:00Z"
+end_utc = "2026-11-29T00:00:00Z"
+expected_rows = 8760
+interval_ms = 3600000
+timestamp_field = "close_time"
+
+[market.sources]
+archive_base_url = "https://data.binance.vision"
+rest_primary = "https://data-api.binance.vision"
+rest_secondary = "https://api.binance.com"
+rest_limit = 1000
+
+[onchain]
+network = "ethereum_mainnet"
+chain_id = 1
+asset = "ETH"
+min_value_eth = "10.0"
+target_rows = 5000
+minimum_rows = 2000
+maximum_rows = 5000
+confirmation_delay_ms = 12000
+start_utc = "2025-11-29T00:00:00Z"
+end_utc = "2026-11-29T00:00:00Z"
+max_scan_blocks = 10000
+label_policy = "recipient_first"
+sample_type = "recent_qualified_transactions"
+availability_mode = "simulated"
+
+[onchain.sources]
+rpc_primary = "https://ethereum-rpc.publicnode.com"
+rpc_secondary = "https://eth.llamarpc.com"
+rpc_batch_size = 20
+
+[http]
+connect_timeout_seconds = 5
+read_timeout_seconds = 15
+max_attempts = 4
+retry_base_seconds = 1.0
+minimum_request_interval_seconds = 0.2
+maximum_retry_after_seconds = 60
+
+[backtest]
+fast_period = 12
+slow_period = 26
+initial_capital = 100000.0
+fee_rate = 0.0004
+slippage_rate = 0.0001
+execution_mode = "next_bar_open"
+position_mode = "long_only_full_allocation"
+signal_mode = "ema_state"
+warmup_bars = 0
+force_close_at_end = false
+numeric_type = "float64"
+fee_currency = "USDT"
+
+[risk]
+ddof = 1
+sharpe_annualization_factor = 252
+hourly_annualization_factor = 8760
+risk_free_rate = 0.0
+minimum_volatility = 1e-12
+
+[validation]
+ema_atol = 1e-8
+ema_rtol = 1e-10
+equity_atol = 1e-6
+equity_rtol = 1e-10
+risk_atol = 1e-8
+risk_rtol = 1e-8
+onchain_audit_sample_size = 20
+
+[paths]
+btc_csv = "data/BTC-USDT_1H.csv"
+eth_csv = "data/eth_transfers_sample.csv"
+truth_json = "outputs/w1/v05_truth.json"
+ema_csv = "outputs/w1/ema_truth.csv"
+trades_csv = "outputs/w1/trades_truth.csv"
+equity_csv = "outputs/w1/equity_truth.csv"
+quality_report = "outputs/w1/data_quality_report.json"
+manifest = "outputs/w1/dataset_manifest.json"
+eth_metadata = "outputs/w1/eth_sample_metadata.json"

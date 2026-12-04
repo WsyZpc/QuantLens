@@ -8,3 +8,5 @@ __pycache__/
 *.py[cod]
 /data/raw/
 /data/benchmarks/
+/outputs/w1/logs/
+/.pytest_cache/

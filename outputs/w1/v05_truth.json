@@ -1,0 +1,122 @@
+{
+  "account": {
+    "accounting_checks": "PASS",
+    "cumulative_fee": 9500.45102724441,
+    "final_cash": 61817.45934746541,
+    "final_equity": 61817.45934746541,
+    "final_position": 0.0,
+    "trade_count": 316
+  },
+  "comparison_tolerances": {
+    "ema": {
+      "atol": 1e-08,
+      "rtol": 1e-10
+    },
+    "equity": {
+      "atol": 1e-06,
+      "rtol": 1e-10
+    },
+    "risk": {
+      "atol": 1e-08,
+      "rtol": 1e-08
+    }
+  },
+  "cpp_integration": "BLOCKED",
+  "dataset_version": "w1-v1.0.0",
+  "ema_checkpoints": [
+    {
+      "close": 90884.01,
+      "fast_ema_12": 90884.01,
+      "index": 0,
+      "slow_ema_26": 90884.01,
+      "t_event_ms": 1764377999999
+    },
+    {
+      "close": 90881.2,
+      "fast_ema_12": 90883.57769230769,
+      "index": 1,
+      "slow_ema_26": 90883.80185185185,
+      "t_event_ms": 1764381599999
+    },
+    {
+      "close": 90673.19,
+      "fast_ema_12": 90684.69460637045,
+      "index": 11,
+      "slow_ema_26": 90759.8012321542,
+      "t_event_ms": 1764417599999
+    },
+    {
+      "close": 90913.31,
+      "fast_ema_12": 90818.92981301107,
+      "index": 25,
+      "slow_ema_26": 90796.25830179612,
+      "t_event_ms": 1764467999999
+    },
+    {
+      "close": 93362.21,
+      "fast_ema_12": 91758.94300895254,
+      "index": 100,
+      "slow_ema_26": 90341.61020524587,
+      "t_event_ms": 1764737999999
+    },
+    {
+      "close": 59373.34,
+      "fast_ema_12": 59414.56503679785,
+      "index": 8759,
+      "slow_ema_26": 59616.73040752157,
+      "t_event_ms": 1795910399999
+    }
+  ],
+  "metadata": {
+    "config": {
+      "bytes": 2205,
+      "path": "scripts/config/w1.toml",
+      "sha256": "ba8795307a4fbef71edd798393e15987df2217bdb603aaacfede8e6a82ef0e27"
+    },
+    "environment": {
+      "numpy": "2.3.5",
+      "pandas": "2.3.3",
+      "pytest": "9.0.2",
+      "python": "3.12.16",
+      "requests": "2.32.5"
+    },
+    "first_t_event_ms": 1764377999999,
+    "input": {
+      "bytes": 517644,
+      "path": "data/BTC-USDT_1H.csv",
+      "sha256": "3e36d5e366bd2a0416c4bbb218bf0350b17c3936a0cc825227fd54ce662c9c65"
+    },
+    "last_t_event_ms": 1795910399999,
+    "market_availability_model": "close_time_ms + 1; zero additional simulated publication delay",
+    "parameters": {
+      "execution_mode": "next_bar_open",
+      "fast_period": 12,
+      "fee_currency": "USDT",
+      "fee_rate": 0.0004,
+      "force_close_at_end": false,
+      "initial_capital": 100000.0,
+      "numeric_type": "float64",
+      "position_mode": "long_only_full_allocation",
+      "signal_mode": "ema_state",
+      "slippage_rate": 0.0001,
+      "slow_period": 26,
+      "warmup_bars": 0
+    },
+    "rows": 8760
+  },
+  "reference_mode": "python_reference",
+  "research_metrics": {
+    "sharpe_hourly_annualized": -1.537592707029373,
+    "volatility_hourly_annualized": 0.28622629320394116
+  },
+  "risk_metrics": {
+    "max_drawdown": 0.4055529917150446,
+    "sharpe": -0.26078915534145564,
+    "total_return": -0.3818254065253459,
+    "volatility": 0.0030581407735767144
+  },
+  "schema_version": "v0.5",
+  "unexecuted_order": {
+    "side": "NONE"
+  }
+}

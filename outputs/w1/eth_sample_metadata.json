@@ -1,0 +1,213 @@
+{
+  "anchor_block": {
+    "hash": "0xec5cead25cdcdf79c35f98abd8d34fcec0b1f0d1f5c6eeadcd917c57f9afaf0f",
+    "number": 26517182,
+    "timestamp": 1795910399
+  },
+  "asset": "native ETH external transactions",
+  "audit": {
+    "checks": [
+      {
+        "block_hash": "0x8e945085a8ea83c5ea68b039f94c5bb318aa040fdd9e1e2469a7a957141b7527",
+        "block_num": 26512640,
+        "index": 0,
+        "status": "PASS",
+        "tx_hash": "0x64d7ffff13151bfe2ece269cad27e9f9659725a763482897071d2230216b8bfd",
+        "value_wei": "63303711110532284416"
+      },
+      {
+        "block_hash": "0x6a187adf7021fed49512b6a4d68caa2331be79ee322d5311bbfe5ee6932f5fdf",
+        "block_num": 26512757,
+        "index": 263,
+        "status": "PASS",
+        "tx_hash": "0xd198426146ff5cecd48a8f304e198cc851e1de5f2e611d755e06a2e0e3506691",
+        "value_wei": "23000000000000000000"
+      },
+      {
+        "block_hash": "0xcce53f57ae02b188f49a1f075fa62443fafaf935d053bcf0f6c9fe353fd272dc",
+        "block_num": 26512876,
+        "index": 526,
+        "status": "PASS",
+        "tx_hash": "0xe55b6ce9729be9a8a105b652ef7075ac08449039483ab4d4c9154bb38ac49307",
+        "value_wei": "36032554852996570000"
+      },
+      {
+        "block_hash": "0x4e0de7a84bf799326bd82177665cc204d2f9829fe57aa02646f2a011b7d72180",
+        "block_num": 26513114,
+        "index": 789,
+        "status": "PASS",
+        "tx_hash": "0x81539f120e64690fb51452255a327e7074b853bd5f88b361a4ccda9c8e6a693c",
+        "value_wei": "44247897297470406640"
+      },
+      {
+        "block_hash": "0xcaf2d50377601b7821206d9aadb23f95815202333d7979f17fb44dd08fc90b64",
+        "block_num": 26513365,
+        "index": 1052,
+        "status": "PASS",
+        "tx_hash": "0x5b9896aa2ac09d58320318a98d6281149a50258bd0a84b3e911f3466a8efb186",
+        "value_wei": "13005079360000000000"
+      },
+      {
+        "block_hash": "0xc13c56295f01efb019957412992645e16168cf07a42a778bbc5cb745f501d741",
+        "block_num": 26513562,
+        "index": 1315,
+        "status": "PASS",
+        "tx_hash": "0x0777723a80e5a3dbb2215dcd5dcc6b381281a77539145e41e9de441b0cfc252d",
+        "value_wei": "18323731056870000000"
+      },
+      {
+        "block_hash": "0x85a0d8a7c13ac4d6d3089ec3752669e781d019bb7a396fdaad0e6583cfa89a20",
+        "block_num": 26513762,
+        "index": 1578,
+        "status": "PASS",
+        "tx_hash": "0xac9b2717c01907ff0aafcb47b10aa34e29a8e8dab7cc5ceb03ec4e7c687f6896",
+        "value_wei": "471852850000000000000"
+      },
+      {
+        "block_hash": "0x56be5dcf9d6a5bc9bd1b223008df76f43414bcc88468c69308eeb4512f17d505",
+        "block_num": 26513992,
+        "index": 1841,
+        "status": "PASS",
+        "tx_hash": "0x2a8abeb3fe9dba40342a1e1fea956bcea0a393557f5552650e0ec8895afbe73f",
+        "value_wei": "10820000000000000000"
+      },
+      {
+        "block_hash": "0x9f47a818bc5b8c306c9edd8323ceec5b1cf0d862962ed1ef49cb478283db14d9",
+        "block_num": 26514328,
+        "index": 2104,
+        "status": "PASS",
+        "tx_hash": "0x6c91d64b5a3a6e80a878679556158699c797d49c3c480abdfd8eb871fbe3d451",
+        "value_wei": "181807760100000000000"
+      },
+      {
+        "block_hash": "0x502d313f4ad7b95ff65d54e20bd6dd5e637b058fcde0c6bd5b1ba08e5e6ba06c",
+        "block_num": 26514560,
+        "index": 2367,
+        "status": "PASS",
+        "tx_hash": "0x3432a2ebd9be95bf557e702200715d2bccc412256073fdbc1bd921508344cd91",
+        "value_wei": "52827592055166812160"
+      },
+      {
+        "block_hash": "0x9627ac142d2471ad59f48b73c58549b44cab2d303f897f10ea6f514c6849eaaf",
+        "block_num": 26514803,
+        "index": 2631,
+        "status": "PASS",
+        "tx_hash": "0xd0453cf0713b80bf4c6574a15eee3636841243e610f87c4ab1e095003dd41a69",
+        "value_wei": "10394900000000000000"
+      },
+      {
+        "block_hash": "0x89f9a87e554d3c63b22161c6a281cb865409559722b9e05155df9633f9f725e8",
+        "block_num": 26515091,
+        "index": 2894,
+        "status": "PASS",
+        "tx_hash": "0x020848bc834dd7f8aa84be7343ee5da77562878d00eb414c9d76b38a70215e13",
+        "value_wei": "13111524131920305700"
+      },
+      {
+        "block_hash": "0xd6592f9f0f6fa5d853f90203dc4e0bf96beb1ae232513130d5e035a6974e6c18",
+        "block_num": 26515321,
+        "index": 3157,
+        "status": "PASS",
+        "tx_hash": "0x3b6689f57bfa99af155fd6ae903af97ba3dd26e881310ee3e7186379f2701935",
+        "value_wei": "15091209756900000000"
+      },
+      {
+        "block_hash": "0x278b511f491b2c32380ee14dd38ceb627c3bea18d5a9dc66aab4567b92eae23d",
+        "block_num": 26515656,
+        "index": 3420,
+        "status": "PASS",
+        "tx_hash": "0xe93b0117e2186bdf9acdf003c614db93d357e566430f51daf3d129e76cdcd3fc",
+        "value_wei": "10000000000000000000"
+      },
+      {
+        "block_hash": "0xcf6fc015ca590bf24875d2cb8661944391ce0448106688f24738acd4f1e51ecf",
+        "block_num": 26515892,
+        "index": 3683,
+        "status": "PASS",
+        "tx_hash": "0x211e67110fb728876f0053132dd49cba70270cd996e677f36d13e16835a52913",
+        "value_wei": "90224204547290152960"
+      },
+      {
+        "block_hash": "0xa1ec659e51f7efaba8cf8bead2ccb3184ecf3b267db8877bc359d4ed5903e2d7",
+        "block_num": 26516109,
+        "index": 3946,
+        "status": "PASS",
+        "tx_hash": "0xf5372481b2f3f6c1c32ccd5339f34707c5fa73e1c3b713dfdaaf65aacebc3cea",
+        "value_wei": "16661747920000000000"
+      },
+      {
+        "block_hash": "0x34dc1c415db1cd0673037f847f243d7f782b02723a06f6e4907c19785d699c12",
+        "block_num": 26516337,
+        "index": 4209,
+        "status": "PASS",
+        "tx_hash": "0x7cffc17182ad9b15b448370bdb44e9a189f633e0b57d7b4b006e6a8f7fb7d99f",
+        "value_wei": "50000013834380615000"
+      },
+      {
+        "block_hash": "0x34b19de65e7c69d10bdf89da0a9493a71344f8c9c1121241364e87ad9a5aacc6",
+        "block_num": 26516637,
+        "index": 4472,
+        "status": "PASS",
+        "tx_hash": "0x987d4e4e80bc5871ca2c2ec9094a6af8b6b29410de9ecd7dabfa0dd51c7a3b36",
+        "value_wei": "34466445580000000000"
+      },
+      {
+        "block_hash": "0x5f5b6c948a1ffc0a25b69c08d9253d90a1b600d7092d93372fb668c3751a6a27",
+        "block_num": 26516895,
+        "index": 4735,
+        "status": "PASS",
+        "tx_hash": "0xed37cba4724e37f078a53877555a39742c3a18d148c781bdb144e521f87ba83a",
+        "value_wei": "11214085034547867148"
+      },
+      {
+        "block_hash": "0x359111f4503a3f9f5cb93202bc8304cf7dab190a7475d72f6e56ffe16f6a08b2",
+        "block_num": 26517181,
+        "index": 4999,
+        "status": "PASS",
+        "tx_hash": "0x1239d096c3b840718e9c09841a84b10415f3782f93809c18f4b12b9d10e40bd0",
+        "value_wei": "15208736810000000000"
+      }
+    ],
+    "mode": "same_provider",
+    "provider": "https://ethereum-rpc.publicnode.com",
+    "sample_size": 20,
+    "status": "PASS"
+  },
+  "availability_mode": "simulated",
+  "candidate_count": 5035,
+  "chain_id": 1,
+  "confirmation_delay_ms": 12000,
+  "csv_sha256": "f9de047b975003c24f9afd3bd88fb62aa59ed995d3e82ca005e35a76ccdf5299",
+  "dataset_version": "w1-v1.0.0",
+  "exported_rows": 5000,
+  "failed_transactions_excluded": 12,
+  "first_t_event_ms": 1795855835000,
+  "historical_availability_verified": false,
+  "labels": {
+    "config_sha256": "6857d627b25fc0894e78a21a1eb1f653172a12ba785322b248dc8b5c87d86862",
+    "coverage": 0.0,
+    "historical_availability_verified": false,
+    "known_rows": 0,
+    "schema_version": "1.0",
+    "unknown_rows": 5000,
+    "usage": "descriptive only; never supplied to historical strategy"
+  },
+  "last_t_event_ms": 1795910387000,
+  "min_value_eth": "10.0",
+  "min_value_wei": "10000000000000000000",
+  "primary_provider": "https://ethereum-rpc.publicnode.com",
+  "provider_failures": {
+    "https://eth.llamarpc.com": "HTTP 525 from https://eth.llamarpc.com"
+  },
+  "sample_type": "recent_qualified_transactions",
+  "scan_first_block": 26512623,
+  "scan_last_block": 26517182,
+  "scanned_blocks": 4560,
+  "schema_version": "1.0",
+  "snapshot": {
+    "bytes": 286799,
+    "path": "data/raw/eth/snapshot.json",
+    "sha256": "9083e84003d97f83748fbe1ef1350ad5d47c184ff7a94038c034ac1aa5cc5e4c"
+  },
+  "successful_qualified_count": 5023
+}
