@@ -10,7 +10,7 @@ C++ 联调: BLOCKED（现有骨架无 CsvDataLoader、EMA、回测逐行导出�
 
 仓库：WsyZpc/QuantLens；origin：https://github.com/WsyZpc/QuantLens.git；目标分支：ai/w1-data。
 
-生成报告时本地 HEAD：`d42f233881036a301a9a9e2aca66dc5c9975676a`；远程跟踪 HEAD：`d42f233881036a301a9a9e2aca66dc5c9975676a`。本段不将待提交内容冒充已推送。最终推送核验另附于报告末尾。
+已验证的实现提交：`b50c68557a6a154b799a663fb738fbeb88ef8146`。实现推送后，本地 HEAD 与 `origin/ai/w1-data` 均为此 SHA，工作区干净。此回执随后由仅修改本报告的文档提交保存；为避免自引用，文档提交自身 SHA 不嵌入自身，最终分支 HEAD 以 Git 日志和远程查询为准。
 
 python 3.12.16, numpy 2.3.5, pandas 2.3.3, requests 2.32.5, pytest 9.0.2
 
@@ -84,3 +84,13 @@ BTC 首末事件 UTC 为 2025-11-29T00:59:59.999Z / 2026-11-28T23:59:59.999Z；�
 ETH 原始候选 5035 条，成功 5023 条，排除失败交易 12 条；选择最近 5000 条，按最终 CSV 排序。20 条同源抽检全部 PASS，不能等同于独立节点交叉验证。
 
 Manifest 中 BTC 原始快照 82 个文件、ETH 1274 个文件/哈希旁路文件；正式 CSV 与六个数值/质量输出的哈希独立核验一致。日志为忽略文件，详细阶段记录见 `scripts/W1_VALIDATION_LOG.md`。
+
+## 提交与推送核验
+
+- 实现提交：`b50c68557a6a154b799a663fb738fbeb88ef8146`，`feat: implement W1 Python data pipeline`；52 个文件，全部属于 W1 允许范围。
+- `git diff --cached --check`、暂存路径/大小/保护目录检查、远程祖先检查全部实际通过。
+- `git push -u origin HEAD:refs/heads/ai/w1-data` 实际退出 0；GitHub 返回 `d42f233..b50c685 HEAD -> ai/w1-data`。
+- 推送后指定 ref 的 fetch、`git ls-remote --heads origin` 实际退出 0；远程 `refs/heads/ai/w1-data` 为上述实现 SHA，与本地 HEAD 一致。
+- 实现推送核验时 `git status --porcelain=v1 --untracked-files=all` 为空；保护文件相对初始提交的完整 diff 为空。
+- `main` 仍为 `d42f233881036a301a9a9e2aca66dc5c9975676a`；`lead/w1-core` 仍为 `a55318c775669c67299ee9e1c9ecf45180172722`。
+- 此次只向 `origin/ai/w1-data` 推送，没有创建 PR、合并或强制推送。Python W1 达到交付标准；C++ 联调仍为 BLOCKED。
